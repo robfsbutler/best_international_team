@@ -15,11 +15,14 @@ How appearances are scraped:
   that link and parse the most recent season's total appearances.
 
 Scoring formula:
-  weighted_score = club_elo × sqrt(apps / max_apps_in_dataset)
+  weighted_score = club_elo × apps_weight
 
-  The square root softening means a player on half the max appearances still
-  contributes ~71% of their club Elo, rather than 50% (linear).
-  Players with no apps data found fall back to unweighted club Elo.
+  apps_weight anchors:
+    no apps data  → 1.0  (unknown availability, treated as fully available)
+    0 appearances → 0.5  (named in squad but did not play)
+    1 appearance  → 0.8  (floor for any playing time)
+    max_apps      → 1.0  (ever-present player)
+  Between 1 and max_apps the weight scales linearly from 0.8 → 1.0.
 
 Requirements:
     pip install thefuzz python-Levenshtein requests beautifulsoup4 pandas
@@ -34,26 +37,78 @@ Outputs:
     squad_index.csv         - Final ranked table of all nations
 """
 
+import html as html_mod
 import time, re, sys
 import pandas as pd
 import requests
 from bs4 import BeautifulSoup
-from thefuzz import process as fuzz_process
+from thefuzz import fuzz, process as fuzz_process
 
 # ─────────────────────────────────────────────────────────────────────────────
 # CONFIGURATION
 # ─────────────────────────────────────────────────────────────────────────────
 
-# Players at clubs not found in the database are assigned this Elo score.
-# worldclubratings.com covers 2000+ top-tier clubs across 174 countries.
-# Clubs outside the DB are typically semi-professional or amateur.
-# The global median club Elo is ~1450; top clubs ~1900-2060.
-# 1100 = conservative floor for genuinely unranked clubs.
-FLOOR_ELO = 1100
+# Players at clubs not found in the database are assigned the minimum Elo
+# from the worldclubratings.com dataset, computed at runtime in build_index().
 
-# Fuzzy match sensitivity (0-100). 85 handles most naming variants
-# (e.g. "FC Barcelona" vs "Barcelona", "Man United" vs "Manchester United").
+# Fuzzy match sensitivity (0-100). Uses token_sort_ratio (sorts tokens before
+# comparing), which avoids false positives from WRatio's substring boosting.
+# 85 safely handles real variants (accents, FC prefix/suffix) — false positives
+# with token_sort_ratio top out at ~76, so there is plenty of headroom.
 FUZZY_THRESHOLD = 85
+
+# Manual overrides: Wikipedia club name → exact DB club name.
+# Required when the DB uses a different language or abbreviation and no
+# algorithmic normalisation can bridge the gap.  Add new entries here as
+# needed; these are checked before any fuzzy matching.
+CLUB_NAME_MAP = {
+    # Italian clubs — DB uses German-language names
+    "Milan":                    "AC Mailand",
+    "AC Milan":                 "AC Mailand",
+    "Inter":                    "Inter Mailand",
+    "Inter Milan":              "Inter Mailand",
+    "Napoli":                   "SSC Neapel",
+    "SSC Napoli":               "SSC Neapel",
+    "Roma":                     "AS Rom",
+    "AS Roma":                  "AS Rom",
+    "Lazio":                    "Lazio Rom",
+    "SS Lazio":                 "Lazio Rom",
+    "Fiorentina":               "AC Florenz",
+    "ACF Fiorentina":           "AC Florenz",
+    "Torino":                   "FC Turin",
+    "Torino FC":                "FC Turin",
+    "Genoa":                    "CFC Genua",
+    "Genoa CFC":                "CFC Genua",
+    "Juventus":                 "Juventus Turin",
+    "Atalanta":                 "Atalanta Bergamo",
+    # French clubs — DB name differs from common Wikipedia usage
+    "Paris Saint-Germain":      "PSG",
+    "Paris SG":                 "PSG",
+    "Rennes":                   "Stade Rennes",
+    "Stade Rennais":            "Stade Rennes",
+    "Brest":                    "Stade Brest",
+    # Turkish clubs — DB appends city name
+    "Fenerbahçe":               "Fenerbahçe Istanbul",
+    "Galatasaray":              "Galatasaray Istanbul",
+    "Beşiktaş":                 "Beşiktaş Istanbul",
+    # Dutch clubs — DB appends city name
+    "Ajax":                     "Ajax Amsterdam",
+    # English clubs — DB uses full/formal name
+    "Tottenham":                "Tottenham Hotspur",
+    "Spurs":                    "Tottenham Hotspur",
+    "Newcastle":                "Newcastle United",
+    "West Ham":                 "West Ham United",
+    "Brighton":                 "Brighton & Hove Albion",   # DB: html-unescaped
+    "Wolverhampton":            "Wolverhampton Wanderers",
+    "Wolves":                   "Wolverhampton Wanderers",
+    "Nottingham Forest":        "Nottingham Forest",   # verify exact DB name
+    # Spanish clubs
+    "Betis":                    "Betis Sevilla",
+    "Real Betis":               "Betis Sevilla",
+    "Sevilla":                  "FC Sevilla",
+    "Osasuna":                  "CA Osasuna",
+    "Mallorca":                 "RCD Mallorca",
+}
 
 # ─────────────────────────────────────────────────────────────────────────────
 # ALL FIFA MEMBER NATIONS → Wikipedia page title
@@ -400,7 +455,7 @@ def scrape_club_ratings() -> pd.DataFrame:
     ranks, clubs, countries, elos = cols[0], cols[2], cols[3], cols[4]
 
     records = [
-        {"rank": r, "club": c, "country": co, "elo": e}
+        {"rank": r, "club": html_mod.unescape(c), "country": co, "elo": e}
         for r, c, co, e in zip(ranks, clubs, countries, elos)
     ]
 
@@ -432,10 +487,18 @@ def get_player_appearances(player_url: str, session: requests.Session) -> int | 
     Follows a Wikipedia player page link and extracts total club appearances
     for the current season from the career statistics table.
 
-    Wikipedia career stats tables have rows per season with columns for each
-    competition (League, Cup, Europe, Total). We read the 'Total' apps column
-    for the current season row. Falls back to the most recent season row if
-    the current season isn't listed yet (e.g. newly promoted players).
+    Wikipedia career stats tables use two header rows:
+      Row 0: Club | Season | League | National Cup | ... | Total   (group headers)
+      Row 1: Division | Apps | Goals | Apps | Goals | ... | Apps | Goals  (sub-headers)
+
+    Because the top-level header never contains "apps", we can't use it to
+    locate the Total Apps column by index. Instead we rely on the fact that
+    career stats tables always end with Total Apps | Total Goals — so the
+    second-to-last cell in any data row is Total Apps.
+
+    A second complication: "continuation" rows (same club, next season) omit
+    the Club cell, so the Season value sits at index 0 rather than 1. We
+    therefore search the first three cells of every row for the season label.
 
     Returns integer appearances, or None if the table can't be parsed.
     """
@@ -447,61 +510,64 @@ def get_player_appearances(player_url: str, session: requests.Session) -> int | 
 
     soup = BeautifulSoup(resp.text, "html.parser")
     season_label = current_season_label()
+    target_norm = re.sub(r"[\u2013\u2014\-\u2212]", "\u2013", season_label)
 
     for table in soup.find_all("table", class_=re.compile("wikitable")):
-        header_row = table.find("tr")
-        if not header_row:
-            continue
-        col_texts = [th.get_text(strip=True).lower()
-                     for th in header_row.find_all(["th", "td"])]
-
-        if "season" not in col_texts:
+        rows = table.find_all("tr")
+        if len(rows) < 3:
             continue
 
-        season_idx = col_texts.index("season")
+        # Confirm this is a career stats table: "season" appears in row 0 or 1
+        has_season = False
+        data_start = 0
+        for ri in range(min(3, len(rows))):
+            hdrs = [c.get_text(strip=True).lower()
+                    for c in rows[ri].find_all(["th", "td"])]
+            if "season" in hdrs:
+                has_season = True
+                data_start = ri + 1
+                # Skip a sub-header row (contains "apps" / "division")
+                if data_start < len(rows):
+                    sub = [c.get_text(strip=True).lower()
+                           for c in rows[data_start].find_all(["th", "td"])]
+                    if "apps" in sub or "division" in sub:
+                        data_start += 1
+                break
 
-        # Locate the Total apps column — Wikipedia labels it "Total" with
-        # an apps sub-column. We find the last column with "apps" or the
-        # rightmost numeric apps column after season.
-        # Strategy: find column indices of all headers containing "apps",
-        # then prefer the one furthest right (most likely to be "Total Apps").
-        apps_idxs = [i for i, h in enumerate(col_texts)
-                     if re.search(r"^apps?$|^mps?$|^pld$|^played$|^matches$", h)]
-
-        # Also look for a "total" section — Wikipedia often has grouped headers
-        # where "Total" spans multiple columns; the apps sub-column of Total
-        # is what we want. We approximate by taking the last apps column.
-        target_apps_idx = apps_idxs[-1] if apps_idxs else None
-        if target_apps_idx is None:
+        if not has_season:
             continue
 
-        all_rows = table.find_all("tr")[1:]
         target_row = None
         most_recent_row = None
 
-        for row in all_rows:
+        for row in rows[data_start:]:
             cells = row.find_all(["td", "th"])
-            if len(cells) <= season_idx:
+            if len(cells) < 3:
                 continue
-            raw = cells[season_idx].get_text(strip=True)
-            # Normalise various dash characters Wikipedia uses
-            normalised = re.sub(r"[\u2013\u2014\-\u2212]", "\u2013", raw)
-            target_norm = re.sub(r"[\u2013\u2014\-\u2212]", "\u2013", season_label)
 
-            if normalised == target_norm:
-                target_row = cells
+            # Search cells 0-2 for the season label (handles first-club and
+            # continuation rows, which place season at different indices)
+            for si in range(min(3, len(cells))):
+                raw = cells[si].get_text(strip=True)
+                normalised = re.sub(r"[\u2013\u2014\-\u2212]", "\u2013", raw)
+                if normalised == target_norm:
+                    target_row = cells
+                    break
+                # Track any season row (YYYY–YY pattern) as fallback
+                if re.match(r"^\d{4}[\u2013\u2014\-\u2212]", raw):
+                    most_recent_row = cells
+
+            if target_row:
                 break
-            if re.match(r"^\d{4}", raw):  # any season row
-                most_recent_row = cells
 
         row_to_use = target_row or most_recent_row
-        if not row_to_use:
+        if not row_to_use or len(row_to_use) < 2:
             continue
 
-        if target_apps_idx < len(row_to_use):
-            val = re.sub(r"\[.*?\]", "", row_to_use[target_apps_idx].get_text(strip=True)).strip()
-            if re.match(r"^\d+$", val):
-                return int(val)
+        # Total Apps is always the second-to-last cell; Total Goals is last.
+        val = re.sub(r"\[.*?\]", "", row_to_use[-2].get_text(strip=True)).strip()
+        if re.match(r"^\d+$", val):
+            return int(val)
 
     return None
 
@@ -652,29 +718,80 @@ def build_index(squads_df: pd.DataFrame,
 
     club_list   = ratings_df["club"].tolist()
     club_to_elo = dict(zip(ratings_df["club"], ratings_df["elo"]))
+    floor_elo   = int(ratings_df["elo"].min())
+    print(f"  Floor Elo (min in DB): {floor_elo}")
+
+    # Normalised lookup: strip common prefixes (FC, SC, AS, AC, …) and the
+    # " FC"/" SC" suffix from DB names so "Arsenal" matches "FC Arsenal" etc.
+    # We keep the first (highest-ranked) entry when normalisation creates a collision.
+    _PREFIX = re.compile(
+        r"^(?:FC|AFC|SC|FK|BK|IF|IFK|GIF|BSC|AS|SS|SSC|AC|CA|RCD|CF|SD|SV|US|UD)\s+",
+        re.IGNORECASE,
+    )
+    _SUFFIX = re.compile(r"\s+(?:FC|AFC|SC|FK|BK|SFC)$", re.IGNORECASE)
+
+    def _norm(name: str) -> str:
+        n = _PREFIX.sub("", name.strip())
+        n = _SUFFIX.sub("", n)
+        return n.lower()
+
+    norm_to_db: dict[str, str] = {}
+    for club in club_list:          # list is ranked; first entry wins on collision
+        if not isinstance(club, str):
+            continue
+        key = _norm(club)
+        if key not in norm_to_db:
+            norm_to_db[key] = club
+
+    norm_club_keys = list(norm_to_db.keys())
 
     matched_clubs, matched_elos, match_types = [], [], []
 
     for _, row in squads_df.iterrows():
         raw = row["club"]
 
-        # 1. Exact match
+        if not isinstance(raw, str):
+            matched_clubs.append(None)
+            matched_elos.append(floor_elo)
+            match_types.append("floor")
+            continue
+
+        # 1. Manual override
+        override = CLUB_NAME_MAP.get(raw)
+        if override and override in club_to_elo:
+            matched_clubs.append(override)
+            matched_elos.append(club_to_elo[override])
+            match_types.append("override")
+            continue
+
+        # 2. Exact match
         if raw in club_to_elo:
             matched_clubs.append(raw)
             matched_elos.append(club_to_elo[raw])
             match_types.append("exact")
             continue
 
-        # 2. Fuzzy match
-        result = fuzz_process.extractOne(raw, club_list)
+        # 3. Normalised exact match (handles FC/SC/AS prefix differences)
+        raw_norm = _norm(raw)
+        if raw_norm in norm_to_db:
+            db_club = norm_to_db[raw_norm]
+            matched_clubs.append(db_club)
+            matched_elos.append(club_to_elo[db_club])
+            match_types.append("norm")
+            continue
+
+        # 4. Fuzzy match on normalised names (token_sort_ratio, no substring boost)
+        result = fuzz_process.extractOne(raw_norm, norm_club_keys,
+                                         scorer=fuzz.token_sort_ratio)
         if result and result[1] >= FUZZY_THRESHOLD:
-            matched_clubs.append(result[0])
-            matched_elos.append(club_to_elo[result[0]])
+            db_club = norm_to_db[result[0]]
+            matched_clubs.append(db_club)
+            matched_elos.append(club_to_elo[db_club])
             match_types.append("fuzzy")
         else:
-            # 3. Floor score
+            # 5. Floor
             matched_clubs.append(None)
-            matched_elos.append(FLOOR_ELO)
+            matched_elos.append(floor_elo)
             match_types.append("floor")
 
     squads_df = squads_df.copy()
@@ -683,19 +800,31 @@ def build_index(squads_df: pd.DataFrame,
     squads_df["match_type"]   = match_types
 
     # Apply appearances weighting
+    #
+    # Formula (three fixed anchors, linear between the last two):
+    #   no data  → 1.0   (unknown availability; treated as fully available)
+    #   0 apps   → 0.5   (in squad but didn't play)
+    #   1 app    → 0.8   (floor for any playing time)
+    #   max_apps → 1.0   (ever-present player)
+    #   in between: linear  0.8 + 0.2 × (apps − 1) / (max_apps − 1)
     max_apps = squads_df["apps"].max()
     if pd.isna(max_apps) or max_apps == 0:
         print("  WARNING: No appearances data found — using unweighted Elo scores")
         squads_df["weighted_elo"] = squads_df["club_elo"]
         squads_df["apps_weight"]  = 1.0
     else:
-        import numpy as np
         print(f"  Max appearances in dataset: {int(max_apps)}")
         print(f"  Current season label: {current_season_label()}")
-        # Weight = sqrt(apps / max_apps); fallback to 1.0 if no apps data
-        squads_df["apps_weight"] = squads_df["apps"].apply(
-            lambda a: float(np.sqrt(a / max_apps)) if pd.notna(a) and a > 0 else 1.0
-        )
+        span = max(max_apps - 1, 1)   # denominator; guards against max_apps == 1
+
+        def _apps_weight(a) -> float:
+            if pd.isna(a):
+                return 1.0                          # no data → unpenalised
+            if a == 0:
+                return 0.5                          # in squad, zero minutes
+            return min(0.8 + 0.2 * (a - 1) / span, 1.0)   # 1 app→0.8, max→1.0
+
+        squads_df["apps_weight"] = squads_df["apps"].apply(_apps_weight)
         squads_df["weighted_elo"] = squads_df["club_elo"] * squads_df["apps_weight"]
         apps_coverage = squads_df["apps"].notna().mean() * 100
         print(f"  Apps weighting applied to {apps_coverage:.1f}% of players")
@@ -753,7 +882,7 @@ def build_index(squads_df: pd.DataFrame,
 def main():
     print("=" * 60)
     print("  International Squad Quality Index — Global Edition")
-    print(f"  Nations: {len(INTERNATIONAL_TEAMS)} | Floor Elo: {FLOOR_ELO}")
+    print(f"  Nations: {len(INTERNATIONAL_TEAMS)}")
     print("=" * 60)
 
     # Step 1
