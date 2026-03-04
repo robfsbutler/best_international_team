@@ -22,8 +22,7 @@ Scoring formula:
   Players with no apps data found fall back to unweighted club Elo.
 
 Requirements:
-    pip install playwright thefuzz python-Levenshtein requests beautifulsoup4 pandas
-    python -m playwright install chromium
+    pip install thefuzz python-Levenshtein requests beautifulsoup4 pandas
 
 Usage:
     python international_squad_index.py
@@ -40,7 +39,6 @@ import pandas as pd
 import requests
 from bs4 import BeautifulSoup
 from thefuzz import process as fuzz_process
-from playwright.sync_api import sync_playwright
 
 # ─────────────────────────────────────────────────────────────────────────────
 # CONFIGURATION
@@ -369,75 +367,45 @@ CONFEDERATION_MAP = {
 def scrape_club_ratings() -> pd.DataFrame:
     """
     Scrapes the full men's Elo club rankings from worldclubratings.com.
-    Uses Playwright to render the JS page, and intercepts network traffic
-    to capture any underlying CSV data files.
+    The site embeds all club data as a JSON blob inside a
+    <script type="application/json" data-for="rankdt"> element, so a plain
+    HTTP GET + BeautifulSoup parse is sufficient — no browser required.
+
+    JSON column order: rank, rank_change, club, country, elo, elo_change, id
     Returns DataFrame: rank, club, country, elo
     """
+    import json
+
     print("\n[1/3] Scraping World Club Ratings...")
-    url = "http://worldclubratings.com/rankings/elo_men/index.html"
-    records = []
-    captured_csv = []
+    url = "https://worldclubratings.com/rankings/elo_men/index.html"
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
+    session = requests.Session()
+    session.headers.update({"User-Agent": "SquadQualityBot/1.0 (academic research)"})
 
-        def handle_response(response):
-            if response.status == 200 and ".csv" in response.url:
-                print(f"  Captured data file: {response.url}")
-                try:
-                    body = response.body()
-                    captured_csv.append(body)
-                except Exception:
-                    pass
+    print(f"  Loading: {url}")
+    resp = session.get(url, timeout=30, verify=False)
+    resp.raise_for_status()
 
-        page.on("response", handle_response)
-        print(f"  Loading: {url}")
-        page.goto(url, timeout=45000, wait_until="networkidle")
-        time.sleep(5)
-
-        if captured_csv:
-            import io
-            df = pd.read_csv(io.StringIO(captured_csv[0].decode("utf-8")))
-            print(f"  {len(df)} clubs loaded from CSV")
-            browser.close()
-            return df
-
-        # Fall back to parsing rendered HTML
-        content = page.content()
-        browser.close()
-
-    soup = BeautifulSoup(content, "html.parser")
-    for table in soup.find_all("table"):
-        for row in table.find_all("tr")[1:]:
-            cols = [c.get_text(strip=True) for c in row.find_all(["td", "th"])]
-            if len(cols) < 4:
-                continue
-            try:
-                rank = int(re.sub(r"\D", "", cols[0]))
-            except ValueError:
-                continue
-            numbers = [c for c in cols if re.match(r"^\d{3,4}$", c.replace(",", ""))]
-            texts   = [c for c in cols if len(c) > 2 and not re.match(r"^[\d\+\-\(\)]+$", c)]
-            if len(texts) >= 2 and numbers:
-                records.append({
-                    "rank":    rank,
-                    "club":    texts[0],
-                    "country": texts[1],
-                    "elo":     int(numbers[0].replace(",", "")),
-                })
-
-    if not records:
+    soup = BeautifulSoup(resp.text, "html.parser")
+    script_tag = soup.find("script", {"type": "application/json", "data-for": "rankdt"})
+    if not script_tag:
         raise RuntimeError(
-            "No club data extracted from worldclubratings.com.\n"
-            "The page may require manual interaction. Try:\n"
-            "  1. Open http://worldclubratings.com/rankings/elo_men/ in Chrome\n"
-            "  2. Save the full page as 'club_ratings_page.html'\n"
-            "  3. Re-run this script with LOAD_FROM_FILE = 'club_ratings_page.html'"
+            "Could not find the DataTables JSON block (data-for='rankdt') on "
+            f"{url}. The page structure may have changed."
         )
 
+    payload = json.loads(script_tag.string)
+    cols = payload["x"]["data"]
+    # cols[0]=rank, cols[2]=club, cols[3]=country, cols[4]=elo
+    ranks, clubs, countries, elos = cols[0], cols[2], cols[3], cols[4]
+
+    records = [
+        {"rank": r, "club": c, "country": co, "elo": e}
+        for r, c, co, e in zip(ranks, clubs, countries, elos)
+    ]
+
     df = pd.DataFrame(records).drop_duplicates(subset="club")
-    print(f"  {len(df)} clubs extracted from HTML")
+    print(f"  {len(df)} clubs loaded from worldclubratings.com")
     return df
 
 
