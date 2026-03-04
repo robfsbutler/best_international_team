@@ -108,6 +108,17 @@ CLUB_NAME_MAP = {
     "Sevilla":                  "FC Sevilla",
     "Osasuna":                  "CA Osasuna",
     "Mallorca":                 "RCD Mallorca",
+    # Force floor: clubs absent from DB that fuzzy-match incorrectly
+    # None value = skip fuzzy matching and assign floor Elo instead
+    "Arendal":                  None,   # Norwegian club, not in DB; fuzzy hits FC Arsenal
+    "Barcelona B":              None,   # Reserve team, not in DB; fuzzy hits FC Barcelona
+}
+
+# Nation-aware overrides: (wikipedia_club_name, nation) → exact DB club name.
+# Used when the same club name refers to different clubs in different countries.
+NATION_CLUB_MAP: dict[tuple[str, str], str] = {
+    ("Al-Hilal", "Sudan"):  "Al-Hilal Omdurman",   # Sudanese club; default match is Saudi Al-Hilal SFC
+    ("Al Hilal", "Sudan"):  "Al-Hilal Omdurman",
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -756,13 +767,28 @@ def build_index(squads_df: pd.DataFrame,
             match_types.append("floor")
             continue
 
-        # 1. Manual override
-        override = CLUB_NAME_MAP.get(raw)
-        if override and override in club_to_elo:
-            matched_clubs.append(override)
-            matched_elos.append(club_to_elo[override])
+        # 0. Nation-aware override (same club name, different country)
+        nation_key = (raw, row["nation"])
+        if nation_key in NATION_CLUB_MAP:
+            db_club = NATION_CLUB_MAP[nation_key]
+            matched_clubs.append(db_club)
+            matched_elos.append(club_to_elo[db_club])
             match_types.append("override")
             continue
+
+        # 1. Manual override (None → force floor, bypassing fuzzy)
+        if raw in CLUB_NAME_MAP:
+            override = CLUB_NAME_MAP[raw]
+            if override is None:
+                matched_clubs.append(None)
+                matched_elos.append(floor_elo)
+                match_types.append("floor")
+                continue
+            if override in club_to_elo:
+                matched_clubs.append(override)
+                matched_elos.append(club_to_elo[override])
+                match_types.append("override")
+                continue
 
         # 2. Exact match
         if raw in club_to_elo:
