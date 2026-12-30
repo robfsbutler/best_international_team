@@ -1,11 +1,14 @@
 """
 International Squad Quality Index — Global Edition
 ====================================================
+
+
 Ranks ALL ~210 FIFA member nations by the Elo ratings of the clubs
 their players represent, weighted by current-season club appearances.
 
 Data sources:
   - worldclubratings.com  (club Elo ratings, 2000+ clubs / 174 countries)
+  - transfermarkt.com     (squad market values, top 500 clubs; blended with Elo)
   - Wikipedia             (international squad lists + player pages for appearances)
 
 How appearances are scraped:
@@ -31,7 +34,9 @@ Usage:
     python international_squad_index.py
 
 Outputs:
-    club_ratings.csv        - All clubs + Elo from worldclubratings.com
+    club_ratings.csv        - All clubs + composite Elo (worldclubratings + Transfermarkt)
+    print("  club_ratings_combined.csv — WCR + TM merged: name mappings, composite Elo, percentiles")
+    transfermarkt_values.csv - Raw squad market values from Transfermarkt
     squads.csv              - Raw player + club + appearances per nation
     squads_with_elo.csv     - Player-level data with Elo assignments & weighted scores
     squad_index.csv         - Final ranked table of all nations
@@ -39,6 +44,7 @@ Outputs:
 
 import html as html_mod
 import time, re, sys
+import numpy as np
 import pandas as pd
 import requests
 from bs4 import BeautifulSoup
@@ -56,6 +62,15 @@ from thefuzz import fuzz, process as fuzz_process
 # 85 safely handles real variants (accents, FC prefix/suffix) — false positives
 # with token_sort_ratio top out at ~76, so there is plenty of headroom.
 FUZZY_THRESHOLD = 85
+
+# Weight for worldclubratings Elo vs Transfermarkt squad market value in the
+# composite club score. 1.0 = pure Elo; 0.0 = pure market value.
+# Both metrics are converted to percentile ranks before blending, then mapped
+# back to the Elo scale so the rest of the pipeline is unchanged.
+COMPOSITE_ELO_WEIGHT = 0.60
+
+# Pages to scrape from Transfermarkt (25 clubs per page = top 500 clubs).
+TM_PAGES = 20
 
 # Manual overrides: Wikipedia club name → exact DB club name.
 # Required when the DB uses a different language or abbreviation and no
@@ -117,8 +132,22 @@ CLUB_NAME_MAP = {
 # Nation-aware overrides: (wikipedia_club_name, nation) → exact DB club name.
 # Used when the same club name refers to different clubs in different countries.
 NATION_CLUB_MAP: dict[tuple[str, str], str] = {
-    ("Al-Hilal", "Sudan"):  "Al-Hilal Omdurman",   # Sudanese club; default match is Saudi Al-Hilal SFC
-    ("Al Hilal", "Sudan"):  "Al-Hilal Omdurman",
+    # Al-Hilal disambiguation: Saudi Al-Hilal SFC (high Elo) vs Sudanese Al-Hilal Omdurman
+    ("Al-Hilal", "Sudan"):       "Al-Hilal Omdurman",
+    ("Al Hilal",  "Sudan"):      "Al-Hilal Omdurman",
+    ("Al-Hilal", "Mauritania"):  "Al-Hilal Omdurman",
+    ("Al Hilal",  "Mauritania"): "Al-Hilal Omdurman",
+    # Barcelona disambiguation: FC Barcelona (Spain) vs Barcelona SC (Ecuador)
+    # Wikipedia often omits "SC" for Ecuadorian club; "Barcelona" alone normalises to FC Barcelona
+    ("Barcelona", "Venezuela"):  "Barcelona SC",
+    ("Barcelona", "Ecuador"):    "Barcelona SC",
+}
+
+# Manual player-level apps overrides: (player_name, nation) -> apps count.
+# Use when the Wikipedia scraper cannot parse a player's career stats table
+# (e.g. table layout differs, player is on loan with 0 games shown differently).
+PLAYER_APPS_OVERRIDE: dict[tuple[str, str], int] = {
+    ("Khalil Ayari", "Tunisia"): 0,   # On PSG books but has not featured (0 appearances)
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -475,6 +504,240 @@ def scrape_club_ratings() -> pd.DataFrame:
     return df
 
 
+def _parse_market_value(text: str) -> float | None:
+    """Parse Transfermarkt market value strings into € millions.
+
+    Examples: '€1.20bn' → 1200.0,  '€456.00m' → 456.0,  '€500k' → 0.5
+    """
+    text = text.replace(",", "").replace("\xa0", "").strip()
+    if not text or text in ("-", "0"):
+        return None
+    m = re.match(r"[€$£]?([\d.]+)\s*(bn|m|k)?", text, re.IGNORECASE)
+    if not m:
+        return None
+    val  = float(m.group(1))
+    unit = (m.group(2) or "m").lower()
+    if unit == "bn":
+        return val * 1000.0
+    if unit == "k":
+        return val / 1000.0
+    return val
+
+
+def scrape_transfermarkt_values(n_pages: int = TM_PAGES) -> pd.DataFrame:
+    """
+    Scrapes squad market values from transfermarkt.com/statistik/klubrangliste.
+
+    Returns DataFrame: club, country, market_value_m (€ millions, squad total).
+    Covers the top n_pages × 25 clubs by squad market value.
+    Returns an empty DataFrame on failure so the pipeline continues with Elo only.
+    """
+    print(f"\n[1b/3] Scraping Transfermarkt squad values (top {n_pages * 25} clubs)...")
+    base = "https://www.transfermarkt.com/spieler-statistik/wertvollstemannschaften/marktwertetop"
+    session = requests.Session()
+    session.headers.update({
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/122.0.0.0 Safari/537.36"
+        ),
+        "Referer":        "https://www.transfermarkt.com/",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept":          "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    })
+
+    records: list[dict] = []
+    for page in range(1, n_pages + 1):
+        try:
+            resp = session.get(base, params={"page": page}, timeout=25)
+            resp.raise_for_status()
+        except Exception as e:
+            print(f"  WARNING: Transfermarkt page {page} failed: {e}")
+            break
+
+        soup  = BeautifulSoup(resp.text, "html.parser")
+        table = soup.find("table", class_=re.compile(r"\bitems\b"))
+        if not table:
+            print(f"  WARNING: Transfermarkt table not found on page {page} "
+                  "(possible bot detection) — falling back to Elo-only mode")
+            break
+
+        tbody = table.find("tbody")
+        rows  = tbody.find_all("tr", recursive=False) if tbody else []
+
+        for row in rows:
+            cells = row.find_all("td")
+            if len(cells) < 4:
+                continue
+
+            # Club name — first <a> inside the <td class="hauptlink">
+            name_td = row.find("td", class_="hauptlink")
+            if not name_td:
+                continue
+            club_a = name_td.find("a")
+            if not club_a:
+                continue
+            club = html_mod.unescape(club_a.get_text(strip=True))
+
+            # Country — flag <img> title attribute
+            country = ""
+            flag = row.find("img", class_=re.compile(r"flaggenrahmen|flagge"))
+            if flag:
+                country = flag.get("title", "")
+
+            # Market value — last <td class="rechts"> in the row
+            mv_tds = row.find_all("td", class_="rechts")
+            if not mv_tds:
+                continue
+            mv_m = _parse_market_value(mv_tds[-1].get_text(strip=True))
+            if mv_m is None:
+                continue
+
+            records.append({"club": club, "country": country, "market_value_m": mv_m})
+
+        time.sleep(0.5)
+
+    if not records:
+        print("  No Transfermarkt data retrieved — using Elo only")
+        return pd.DataFrame(columns=["club", "country", "market_value_m"])
+
+    df = pd.DataFrame(records).drop_duplicates(subset="club")
+    print(f"  {len(df)} clubs loaded from Transfermarkt")
+    return df
+
+
+def build_composite_ratings(wcr_df: pd.DataFrame,
+                             tm_df: pd.DataFrame) -> pd.DataFrame:
+    """
+    Merges worldclubratings Elo with Transfermarkt squad market values into a
+    composite club score, returned on the same Elo scale so downstream code
+    is unchanged.
+
+    Method:
+      1. Match TM clubs to WCR clubs using the same name-matching pipeline.
+      2. Fit a log-linear regression:  elo ≈ slope × log(market_value) + intercept
+         using the matched clubs — this calibrates market value to the Elo scale.
+      3. For each matched club:
+             composite_elo = COMPOSITE_ELO_WEIGHT × elo
+                           + (1 − COMPOSITE_ELO_WEIGHT) × predicted_elo_from_mv
+      4. Clubs with no TM data retain their original Elo unchanged.
+
+    Falls back to Elo-only if fewer than 10 clubs match or regression R² < 0.3.
+    Returns wcr_df with "elo" values updated for matched clubs only.
+    """
+    if tm_df.empty:
+        print("  No Transfermarkt data — using Elo only")
+        return wcr_df
+
+    print("\n  Building composite Elo × Market Value ratings...")
+    wcr_df      = wcr_df.copy()
+    wcr_df["elo"] = wcr_df["elo"].astype(float)
+    club_to_elo = dict(zip(wcr_df["club"], wcr_df["elo"]))
+
+    # ── Name-matching: map TM club names → WCR club names ─────────────────────
+    _PREFIX = re.compile(
+        r"^(?:FC|AFC|SC|FK|BK|IF|IFK|GIF|BSC|AS|SS|SSC|AC|CA|RCD|CF|SD|SV|US|UD)\s+",
+        re.IGNORECASE,
+    )
+    _SUFFIX = re.compile(r"\s+(?:FC|AFC|SC|FK|BK|SFC)$", re.IGNORECASE)
+
+    def _norm(name: str) -> str:
+        n = _PREFIX.sub("", str(name).strip())
+        n = _SUFFIX.sub("", n)
+        return n.lower()
+
+    norm_to_wcr: dict[str, str] = {}
+    for club in wcr_df["club"]:
+        if not isinstance(club, str):
+            continue
+        key = _norm(club)
+        if key not in norm_to_wcr:
+            norm_to_wcr[key] = club
+    norm_keys = list(norm_to_wcr.keys())
+
+    wcr_to_mv: dict[str, float]    = {}
+    wcr_to_tm_club: dict[str, str] = {}   # WCR club name → matched TM club name
+
+    for _, tm_row in tm_df.iterrows():
+        raw = tm_row["club"]
+        tm_country = tm_row.get("country", "")
+        mv  = float(tm_row["market_value_m"])
+        override = CLUB_NAME_MAP.get(raw)
+        if override and override in club_to_elo:
+            wcr_to_mv[override] = mv; wcr_to_tm_club[override] = raw; continue
+        if raw in club_to_elo:
+            wcr_to_mv[raw] = mv; wcr_to_tm_club[raw] = raw; continue
+        raw_norm = _norm(raw)
+        if raw_norm in norm_to_wcr:
+            wcr_to_mv[norm_to_wcr[raw_norm]] = mv; wcr_to_tm_club[norm_to_wcr[raw_norm]] = raw; continue
+        result = fuzz_process.extractOne(raw_norm, norm_keys, scorer=fuzz.token_sort_ratio)
+        if result and result[1] >= FUZZY_THRESHOLD:
+            wcr_to_mv[norm_to_wcr[result[0]]] = mv; wcr_to_tm_club[norm_to_wcr[result[0]]] = raw
+
+    n_matched = len(wcr_to_mv)
+    print(f"  TM clubs matched to WCR: {n_matched} / {len(tm_df)}")
+
+    if n_matched < 10:
+        print("  Too few matches — using Elo only")
+        return wcr_df
+
+    # ── Calibrate market value to Elo scale via log-linear regression ──────────
+    matched_clubs = list(wcr_to_mv.keys())
+    elo_vals = np.array([club_to_elo[c] for c in matched_clubs], dtype=float)
+    mv_vals  = np.array([wcr_to_mv[c]  for c in matched_clubs], dtype=float)
+    log_mv   = np.log(mv_vals)
+    coeffs   = np.polyfit(log_mv, elo_vals, 1)          # [slope, intercept]
+    pred     = np.polyval(coeffs, log_mv)
+    ss_res   = np.sum((elo_vals - pred) ** 2)
+    ss_tot   = np.sum((elo_vals - elo_vals.mean()) ** 2)
+    r2       = 1 - ss_res / ss_tot if ss_tot > 0 else 0.0
+
+    print(f"  Regression: elo = {coeffs[0]:.1f} × log(mv) + {coeffs[1]:.1f}  (R²={r2:.3f})")
+
+    if r2 < 0.3:
+        print(f"  R²={r2:.3f} too low — regression unreliable, using Elo only")
+        return wcr_df
+
+    # ── Apply composite to matched clubs; leave all other clubs unchanged ──────
+    w       = COMPOSITE_ELO_WEIGHT
+    elo_idx = {club: i for i, club in enumerate(wcr_df["club"])}
+    for club, mv in wcr_to_mv.items():
+        if club not in elo_idx:
+            continue
+        elo_from_mv  = float(np.polyval(coeffs, np.log(mv)))
+        composite    = round(w * club_to_elo[club] + (1 - w) * elo_from_mv, 1)
+        wcr_df.at[elo_idx[club], "elo"] = composite
+
+    print(f"  Composite applied to {n_matched} clubs "
+          f"(Elo×{w:.0%} + MarketValue×{1-w:.0%})  |  "
+          f"{len(wcr_df) - n_matched} clubs: Elo only (unchanged)")
+
+    # ── Build combined lookup CSV ───────────────────────────────────────────────
+    # Percentile ranks: elo_pct among all WCR clubs, mv_pct among TM-matched only
+    wcr_df["elo_pct"] = wcr_df["elo"].rank(pct=True).mul(100).round(1)
+    mv_series          = pd.Series(wcr_to_mv).rename("market_value_m")
+    mv_pct             = mv_series.rank(pct=True).mul(100).round(1)
+
+    tm_lookup = pd.DataFrame({
+        "wcr_club":        list(wcr_to_tm_club.keys()),
+        "tm_club":         list(wcr_to_tm_club.values()),
+        "market_value_m":  [wcr_to_mv[c] for c in wcr_to_tm_club],
+        "mv_pct":          [float(mv_pct.get(c, float('nan'))) for c in wcr_to_tm_club],
+    })
+
+    combined = (
+        wcr_df[["rank", "club", "country", "elo", "elo_pct"]]
+        .rename(columns={"club": "wcr_club", "country": "wcr_country",
+                         "elo": "composite_elo"})
+        .merge(tm_lookup, on="wcr_club", how="left")
+    )
+    wcr_df = wcr_df.drop(columns=["elo_pct"])
+
+    combined.to_csv("club_ratings_combined.csv", index=False)
+    print(f"  Saved: club_ratings_combined.csv ({len(combined)} clubs, {len(tm_lookup)} with TM data)")
+    return wcr_df
+
+
 # ─────────────────────────────────────────────────────────────────────────────
 # STEP 2: Scrape Wikipedia Squad Pages + Player Pages for Appearances
 # ─────────────────────────────────────────────────────────────────────────────
@@ -825,6 +1088,18 @@ def build_index(squads_df: pd.DataFrame,
     squads_df["club_elo"]     = matched_elos
     squads_df["match_type"]   = match_types
 
+    # Apply manual player-level apps overrides before weighting
+    # Note: apps column contains TOTAL club appearances (all competitions) as
+    # scraped from Wikipedia career stats tables — not league-only games.
+    override_count = 0
+    for (player_name, nation), override_apps in PLAYER_APPS_OVERRIDE.items():
+        mask = (squads_df["player"] == player_name) & (squads_df["nation"] == nation)
+        if mask.any():
+            squads_df.loc[mask, "apps"] = override_apps
+            override_count += 1
+    if override_count:
+        print(f"  Applied {override_count} manual player apps override(s)")
+
     # Apply appearances weighting
     #
     # Formula (three fixed anchors, linear between the last two):
@@ -911,8 +1186,15 @@ def main():
     print(f"  Nations: {len(INTERNATIONAL_TEAMS)}")
     print("=" * 60)
 
-    # Step 1
+    # Step 1a — World Club Ratings (Elo)
     ratings_df = scrape_club_ratings()
+
+    # Step 1b — Transfermarkt (squad market values) + composite Elo
+    tm_df      = scrape_transfermarkt_values()
+    if not tm_df.empty:
+        tm_df.to_csv("transfermarkt_values.csv", index=False)
+        print(f"  Saved: transfermarkt_values.csv ({len(tm_df)} clubs)")
+    ratings_df = build_composite_ratings(ratings_df, tm_df)
     ratings_df.to_csv("club_ratings.csv", index=False)
     print(f"  Saved: club_ratings.csv ({len(ratings_df)} clubs)")
 
@@ -966,10 +1248,11 @@ def main():
     print(conf_summary.to_string())
 
     print("\nFiles saved:")
-    print("  club_ratings.csv      — All clubs + Elo from worldclubratings.com")
-    print("  squads.csv            — Raw squad lists from Wikipedia")
-    print("  squads_with_elo.csv   — Player-level data with Elo assignments")
-    print("  squad_index.csv       — Final ranked table (all nations)")
+    print("  club_ratings.csv          — All clubs + composite Elo (WCR + Transfermarkt)")
+    print("  transfermarkt_values.csv  — Raw squad market values from Transfermarkt")
+    print("  squads.csv                — Raw squad lists from Wikipedia")
+    print("  squads_with_elo.csv       — Player-level data with Elo assignments")
+    print("  squad_index.csv           — Final ranked table (all nations)")
 
 
 if __name__ == "__main__":
