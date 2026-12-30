@@ -1,0 +1,2306 @@
+rank,club,country,elo
+1.0,FC Arsenal,England,1982.5
+2.0,Bayern MÃ¼nchen,Germany,1939.1
+3.0,Real Madrid,Spain,1961.2
+4.0,FC Barcelona,Spain,1930.0
+5.0,FC Liverpool,England,1921.0
+6.0,PSG,France,1911.7
+7.0,Manchester City,England,1894.3
+8.0,Inter Mailand,Italy,1827.6
+9.0,FC Chelsea,England,1861.2
+10.0,AtlÃ©tico Madrid,Spain,1809.4
+11.0,Bayer Leverkusen,Germany,1761.4
+12.0,Sporting CP,Portugal,1767.2
+13.0,Aston Villa,England,1767.6
+14.0,Borussia Dortmund,Germany,1760.2
+15.0,Benfica Lissabon,Portugal,1765.0
+16.0,Atalanta Bergamo,Italy,1757.0
+17.0,AS Rom,Italy,1722.9
+18.0,Newcastle United,England,1757.8
+19.0,Manchester United,England,1754.0
+20.0,Juventus Turin,Italy,1731.0
+21.0,PSV Eindhoven,Netherlands,1675.0
+22.0,SSC Neapel,Italy,1702.8
+23.0,AC Mailand,Italy,1701.0
+24.0,FK BodÃ¸/Glimt,Norway,1695.0
+25.0,Olympiakos PirÃ¤us,Greece,1599.1
+26.0,Betis Sevilla,Spain,1684.0
+27.0,Athletic Bilbao,Spain,1654.4
+28.0,Tottenham Hotspur,England,1730.8
+29.0,Brighton & Hove Albion,England,1688.4
+30.0,Olympique Lyon,France,1621.9
+31.0,Lazio Rom,Italy,1617.8
+32.0,VfB Stuttgart,Germany,1645.6
+33.0,FC Porto,Portugal,1661.8
+34.0,FC BrÃ¼gge,Belgium,1648.0
+35.0,AS Monaco,France,1646.9
+36.0,FC Bologna,Italy,1646.0
+37.0,Al-Hilal SFC,Saudi Arabia,1602.9
+38.0,Real Sociedad,Spain,1619.1
+39.0,Union Saint-Gilloise,Belgium,1640.0
+40.0,FC Brentford,England,1656.2
+41.0,RB Leipzig,Germany,1655.6
+42.0,AFC Bournemouth,England,1655.9
+43.0,SC Freiburg,Germany,1582.1
+44.0,Zenit,Russia,1628.0
+45.0,Celta Vigo,Spain,1569.0
+46.0,FenerbahÃ§e Istanbul,Turkey,1627.0
+47.0,Roter Stern Belgrad,Serbia,1621.0
+48.0,Galatasaray Istanbul,Turkey,1627.1
+49.0,OSC Lille,France,1596.1
+50.0,FC Everton,England,1637.5
+51.0,Celtic Glasgow,Scotland,1605.0
+52.0,Slavia Prag,Czech Republic,1602.0
+53.0,Crystal Palace,England,1647.7
+54.0,FC Villarreal,Spain,1592.5
+55.0,Nottingham Forest,England,1653.8
+56.0,FC Fulham,England,1618.5
+57.0,FC Midtjylland,Denmark,1592.0
+58.0,Sporting Braga,Portugal,1591.0
+59.0,FSV Mainz 05,Germany,1544.7
+60.0,CA Osasuna,Spain,1589.0
+61.0,West Ham United,England,1605.5
+62.0,Olympique Marseille,France,1617.1
+63.0,Feyenoord Rotterdam,Netherlands,1569.9
+64.0,AC Florenz,Italy,1579.8
+65.0,RC Lens,France,1579.0
+66.0,Viktoria Pilsen,Czech Republic,1572.0
+67.0,FK Krasnodar,Russia,1572.0
+68.0,Schachtar Donezk,Ukraine,1569.0
+69.0,Al Ahly,Egypt,1566.0
+70.0,Ajax Amsterdam,Netherlands,1545.1
+71.0,Eintracht Frankfurt,Germany,1602.6
+72.0,Stade Brest,France,1555.0
+73.0,Mamelodi Sundowns,South Africa,1553.0
+74.0,FerencvÃ¡ros Budapest,Hungary,1550.0
+75.0,Al Nassr Riyadh,Saudi Arabia,1549.0
+76.0,Wolverhampton Wanderers,England,1569.3
+77.0,FC Valencia,Spain,1544.0
+78.0,KRC Genk,Belgium,1513.4
+79.0,Rayo Vallecano,Spain,1542.0
+80.0,TSG Hoffenheim,Germany,1538.0
+81.0,Flamengo,Brazil,1537.0
+82.0,FC Augsburg,Germany,1512.9
+83.0,Glasgow Rangers,Scotland,1532.0
+84.0,Panathinaikos,Greece,1529.0
+85.0,Sparta Prag,Czech Republic,1528.0
+87.0,AEK Athen,Greece,1526.0
+86.0,Palmeiras,Brazil,1526.0
+88.0,KÃ KlaksvÃ­k,Faroe Islands,1525.0
+89.0,Borac Banja Luka,Bosnia Herzegovina,1524.0
+90.0,Dinamo Zagreb,Croatia,1517.0
+91.0,Pyramids,Egypt,1517.0
+92.0,Racing StraÃburg,France,1515.0
+93.0,Stade Rennes,France,1519.1
+94.0,Al Ahli SC,Saudi Arabia,1510.5
+95.0,Zrinjski Mostar,Bosnia Herzegovina,1509.0
+96.0,FCSB Bukarest,Romania,1506.0
+97.0,CFR Cluj,Romania,1505.0
+98.0,1. FC Union Berlin,Germany,1505.0
+99.0,FC Girona,Spain,1484.2
+101.0,FC Sevilla,Spain,1499.0
+100.0,The New Saints FC,Wales,1493.0
+103.0,Borussia MÃ¶nchengladbach,Germany,1498.0
+104.0,Levski Sofia,Bulgaria,1498.0
+102.0,PAOK,Greece,1498.0
+105.0,Esperance Tunis,Tunisia,1496.0
+107.0,Ludogorez Rasgrad,Bulgaria,1527.7
+106.0,VfL Wolfsburg,Germany,1493.0
+108.0,Twente Enschede,Netherlands,1505.5
+109.0,Werder Bremen,Germany,1489.0
+110.0,ZSKA Moskau,Russia,1488.0
+111.0,Lokomotive Moskau,Russia,1487.0
+112.0,Fluminense,Brazil,1486.0
+113.0,RCD Mallorca,Spain,1540.8
+114.0,Leeds United,England,1484.0
+115.0,Spartak Moskau,Russia,1474.8
+117.0,FC Turin,Italy,1480.0
+116.0,Young Africans,Tanzania,1480.0
+118.0,FC Getafe,Spain,1480.0
+119.0,FC Kopenhagen,Denmark,1477.0
+120.0,UD Levante,Spain,1476.0
+121.0,Botafogo RJ,Brazil,1477.1
+123.0,AZ Alkmaar,Netherlands,1473.0
+122.0,Hapoel Be'er Sheva,Israel,1473.0
+124.0,ZSKA Sofia,Bulgaria,1472.0
+125.0,RB Salzburg,Austria,1471.0
+126.0,Deportivo AlavÃ©s,Spain,1468.0
+127.0,Viking FK,Norway,1467.0
+129.0,Slovan Bratislava,Slovakia,1463.0
+128.0,KuPS,Finland,1463.0
+130.0,Maccabi Haifa,Israel,1462.0
+132.0,CFC Genua,Italy,1460.0
+131.0,RSC Anderlecht,Belgium,1460.0
+133.0,Linfield FC,Northern Ireland,1459.0
+134.0,Lech Posen,Poland,1458.0
+135.0,RakÃ³w CzÄstochowa,Poland,1456.0
+136.0,Espanyol Barcelona,Spain,1454.0
+137.0,Racing Club,Argentina,1453.0
+138.0,Lincoln Red Imps,Gibraltar,1519.8
+139.0,Como 1907,Italy,1452.0
+140.0,NK Celje,Slovenia,1449.0
+141.0,Kawasaki Frontale,Japan,1449.0
+142.0,DjurgÃ¥rdens IF,Sweden,1448.0
+144.0,AEK Larnaka,Cyprus,1447.0
+145.0,Johor DT,Malaysia,1447.0
+143.0,Vikingur ReykjavÃ­k,Iceland,1447.0
+146.0,Sheriff Tiraspol,Moldova,1446.0
+149.0,Yokohama F. Marinos,Japan,1442.0
+147.0,Riga FC,Latvia,1442.0
+148.0,Paphos FC,Cyprus,1442.0
+150.0,FAR Rabat,Morocco,1440.0
+151.0,Cruz Azul,Mexico,1439.0
+153.0,Å½algiris Vilnius,Lithuania,1438.0
+152.0,Dynamo Kiew,Ukraine,1438.0
+154.0,Petro,Angola,1437.0
+157.0,ETO FC GyÅr,Hungary,1448.9
+155.0,1. FC KÃ¶ln,Germany,1436.0
+156.0,CS Universitatea Craiova,Romania,1436.0
+158.0,HB TÃ³rshavn,Faroe Islands,1435.0
+159.0,QarabaÄ AÄdam,Azerbaijan,1435.0
+160.0,DunajskÃ¡ Streda,Slovakia,1433.0
+162.0,RÄ«gas FS,Latvia,1447.1
+163.0,Udinese Calcio,Italy,1432.0
+161.0,HNK Rijeka,Croatia,1432.0
+164.0,Al-Hilal Omdurman,Sudan,1431.0
+165.0,Hajduk Split,Croatia,1430.0
+166.0,HSV,Germany,1430.0
+169.0,Hammarby IF,Sweden,1429.0
+168.0,Mazembe,Congo Dr,1429.0
+167.0,Raja Casablanca,Morocco,1429.0
+170.0,Dynamo Moskau,Russia,1428.0
+173.0,Berkane,Morocco,1426.0
+172.0,VitÃ³ria GuimarÃ£es,Portugal,1426.0
+171.0,Maccabi Tel Aviv,Israel,1426.0
+174.0,Dinamo Minsk,Belarus,1425.0
+175.0,Sturm Graz,Austria,1425.0
+176.0,Sassuolo Calcio,Italy,1424.0
+177.0,BeÅiktaÅ Istanbul,Turkey,1423.0
+178.0,Orlando,South Africa,1421.0
+179.0,Aarhus GF,Denmark,1419.0
+180.0,NK Maribor,Slovenia,1415.0
+181.0,Zamalek,Egypt,1414.0
+182.0,OGC Nizza,France,1414.0
+183.0,VÃ­kingur GÃ¸ta,Faroe Islands,1413.0
+184.0,MjÃ¤llby AIF,Sweden,1478.5
+185.0,FC Toulouse,France,1411.0
+186.0,LDU Quito,Ecuador,1411.0
+187.0,FC Burnley,England,1410.0
+188.0,Boca Juniors,Argentina,1407.0
+190.0,Larne FC,Northern Ireland,1406.0
+191.0,Al Kuwait,Kuwait,1406.0
+189.0,Sanfrecce Hiroshima,Japan,1406.0
+192.0,Levadia Tallinn,Estonia,1406.0
+193.0,Wydad,Morocco,1404.0
+193.0,Wydad AC,Morocco,1404.0
+194.0,Austria Wien,Austria,1403.0
+196.0,Buriram,Thailand,1403.0
+195.0,Flora Tallinn,Estonia,1403.0
+197.0,Olimpija Ljubljana,Slovenia,1402.0
+199.0,Vissel Kobe,Japan,1401.0
+198.0,Royal Antwerpen,Belgium,1401.0
+201.0,Deportivo Toluca,Mexico,1400.0
+200.0,St Josephâs FC,Gibraltar,1400.0
+202.0,PuskÃ¡s AkadÃ©mia FC,Hungary,1399.0
+203.0,Istanbul BaÅakÅehir,Turkey,1399.0
+204.0,KF ShkÃ«ndija,North Macedonia,1398.0
+205.0,BrÃ¸ndby IF,Denmark,1397.0
+206.0,Auckland City,New Zealand,1397.0
+207.0,Parma Calcio,Italy,1396.0
+208.0,Trabzonspor,Turkey,1396.0
+210.0,FC NordsjÃ¦lland,Denmark,1395.0
+209.0,1. FC Heidenheim,Germany,1395.0
+211.0,FC Ararat-Armenia,Armenia,1395.0
+212.0,LASK,Austria,1394.0
+213.0,Simba,Tanzania,1393.0
+216.0,River Plate,Argentina,1393.0
+214.0,Shamrock Rovers,Ireland Republic,1393.0
+215.0,Belouizdad,Algeria,1393.0
+217.0,Jagiellonia BiaÅystok,Poland,1392.0
+218.0,Al-Ittihad FC,Saudi Arabia,1391.0
+219.0,Atletico-MG,Brazil,1391.0
+220.0,APOEL Nikosia,Cyprus,1390.0
+221.0,FC Lorient,France,1390.0
+224.0,Partizan Belgrad,Serbia,1388.0
+223.0,FK Sarajevo,Bosnia Herzegovina,1388.0
+222.0,Bolivar,Bolivia,1388.0
+226.0,KAA Gent,Belgium,1387.0
+225.0,Brann Bergen,Norway,1387.0
+227.0,Al-Ahli Dubai,United Arab Emirates,1386.0
+228.0,Penarol,Uruguay,1386.0
+230.0,Omonia Nikosia,Cyprus,1385.0
+229.0,Cagliari Calcio,Italy,1385.0
+231.0,Molde FK,Norway,1384.0
+232.0,FC Lugano,Switzerland,1382.0
+233.0,Inter Miami,United States,1380.0
+234.0,Persepolis,Iran,1380.0
+235.0,Young Boys Bern,Switzerland,1379.0
+236.0,CF Monterrey,Mexico,1377.0
+237.0,Inter Club d'Esacaldes,Andorra,1376.0
+238.0,Corinthians,Brazil,1374.0
+239.0,FC Basel,Switzerland,1373.0
+240.0,Cherno More Varna,Bulgaria,1372.0
+241.0,Servette Genf,Switzerland,1372.0
+242.0,FC Elche,Spain,1371.0
+243.0,Al Ansar,Lebanon,1369.0
+247.0,FC Thun,Switzerland,1368.0
+245.0,Kashima Antlers,Japan,1368.0
+246.0,Tractor,Iran,1368.0
+244.0,FC Petrocub,Moldova,1368.0
+248.0,AJ Auxerre,France,1367.0
+249.0,UANL Tigres,Mexico,1470.6
+251.0,Pjunik Jerewan,Armenia,1366.0
+250.0,Apollon Limassol,Cyprus,1366.0
+252.0,AFC Sunderland,England,1365.0
+253.0,FC Utrecht,Netherlands,1364.0
+254.0,Club AmÃ©rica,Mexico,1364.0
+255.0,Alajuelense,Costa Rica,1363.0
+257.0,PogoÅ Stettin,Poland,1363.0
+256.0,Jeonbuk FC,Korea Republic,1363.0
+258.0,Fortaleza,Brazil,1362.0
+259.0,Universitatea Cluj,Romania,1362.0
+260.0,BATE Borissow,Belarus,1361.0
+261.0,FC Ilves,Finland,1360.0
+263.0,Olimpia,Honduras,1359.0
+262.0,FK Jablonec,Czech Republic,1359.0
+264.0,US Lecce,Italy,1357.0
+266.0,VV St. Truiden,Belgium,1356.0
+265.0,FC Differdingen 03,Luxembourg,1356.0
+270.0,Derry City,Ireland Republic,1355.0
+268.0,Lion City,Singapore,1355.0
+269.0,Nacional,Uruguay,1355.0
+267.0,Columbus Crew,United States,1355.0
+271.0,MalmÃ¶ FF,Sweden,1355.0
+272.0,FC Astana,Kazakhstan,1354.0
+273.0,FC St. Pauli,Germany,1353.0
+274.0,Al-Sadd SC,Qatar,1352.0
+275.0,AIK Stockholm,Sweden,1351.0
+279.0,FC Dila Gori,Georgia,1350.0
+276.0,MÅ K Å½ilina,Slovakia,1350.0
+277.0,BanÃ­k Ostrau,Czech Republic,1350.0
+278.0,Internacional,Brazil,1350.0
+281.0,Etoile Sahel,Tunisia,1349.0
+280.0,IF Elfsborg,Sweden,1349.0
+282.0,MC Alger,Algeria,1348.0
+283.0,Arda Kardschali,Bulgaria,1347.0
+284.0,RSC Charleroi,Belgium,1347.0
+285.0,FC Koper,Slovenia,1347.0
+286.0,FC St. Gallen,Switzerland,1346.0
+287.0,F91 DÃ¼delingen,Luxembourg,1345.0
+291.0,Saprissa,Costa Rica,1342.0
+289.0,FK Rostow,Russia,1342.0
+292.0,Sao Paulo,Brazil,1342.0
+288.0,Ind. del Valle,Ecuador,1342.0
+290.0,Aris Limassol,Cyprus,1342.0
+293.0,Heart of Midlothian,Scotland,1341.0
+294.0,Los Angeles FC,United States,1340.0
+295.0,Cercle BrÃ¼gge,Belgium,1339.0
+297.0,Tampines,Singapore,1339.0
+296.0,KV Mechelen,Belgium,1339.0
+299.0,Nouadhibou,Mauritania,1338.0
+298.0,CA LanÃºs,Argentina,1338.0
+300.0,Saint-Pierroise,Reunion,1337.0
+301.0,BreiÃ°ablik UBK,Iceland,1337.0
+303.0,Rosenborg Trondheim,Norway,1335.0
+304.0,Floriana FC,Malta,1335.0
+302.0,Gamba Osaka,Japan,1335.0
+306.0,Paksi FC,Hungary,1334.0
+305.0,Al Shorta,Iraq,1334.0
+308.0,Shandong Taishan,China Pr,1333.0
+307.0,Albirex Niigata,Singapore,1333.0
+310.0,St. Patrick's,Ireland Republic,1333.0
+309.0,Al Ahed,Lebanon,1333.0
+312.0,SJK SeinÃ¤joki,Finland,1332.0
+311.0,Hellas Verona,Italy,1332.0
+313.0,Al Ahly Tripoli,Libya,1331.0
+314.0,Legia Warschau,Poland,1331.0
+315.0,Al-Wahda,United Arab Emirates,1330.0
+316.0,FC Iberia 1999,Georgia,1329.0
+317.0,FC Santa Coloma,Andorra,1329.0
+318.0,Maniema,Congo Dr,1328.0
+320.0,Ä¦amrun Spartans,Malta,1327.0
+319.0,Shan Utd,Myanmar,1327.0
+321.0,Bangkok Utd,Thailand,1327.0
+322.0,Aris Thessaloniki,Greece,1326.0
+325.0,SP La Fiorita,San Marino,1325.0
+323.0,Hibernian FC,Scotland,1325.0
+324.0,Viborg FF,Denmark,1325.0
+326.0,Seattle Sounders,United States,1323.0
+327.0,NEC Nijmegen,Netherlands,1322.0
+328.0,Spartak Trnava,Slovakia,1320.0
+329.0,Cruzeiro,Brazil,1319.0
+331.0,Shelbourne FC,Ireland Republic,1318.0
+330.0,Torpedo Kutaissi,Georgia,1318.0
+332.0,IK Sirius,Sweden,1317.0
+335.0,Slovan Liberec,Czech Republic,1316.0
+334.0,Glentoran FC,Northern Ireland,1316.0
+333.0,FC Nantes,France,1316.0
+336.0,Pohang Steelers,Korea Republic,1315.0
+337.0,Vipers,Uganda,1315.0
+339.0,Partizani Tirana,Albania,1314.0
+340.0,FC Noah,Armenia,1314.0
+338.0,Rapid Bukarest,Romania,1314.0
+341.0,HJK Helsinki,Finland,1314.0
+343.0,Nejmeh SC,Lebanon,1313.0
+342.0,Polissya Zhytomyr,Ukraine,1313.0
+344.0,Sparta Rotterdam,Netherlands,1312.0
+345.0,Torpedo Zodino,Belarus,1311.0
+346.0,FC FamalicÃ£o,Portugal,1310.0
+347.0,Excelsior,Reunion,1310.0
+350.0,CD Guadalajara,Mexico,1309.0
+348.0,Connah's Quay,Wales,1309.0
+351.0,FC Hradec KrÃ¡lovÃ©,Czech Republic,1309.0
+349.0,FC Struga,North Macedonia,1309.0
+352.0,Al Quwa Al Jawiya,Iraq,1308.0
+356.0,TromsÃ¸ IL,Norway,1308.0
+355.0,Dinamo Tiflis,Georgia,1308.0
+354.0,JS Kabylie,Algeria,1308.0
+353.0,Wolfsberger AC,Austria,1308.0
+357.0,FC Milsami,Moldova,1307.0
+359.0,Al-Duhail,Qatar,1307.0
+358.0,SK Rapid,Austria,1307.0
+360.0,KVC Westerlo,Belgium,1306.0
+362.0,Machida Zelvia,Japan,1305.0
+361.0,Gremio,Brazil,1305.0
+363.0,Rubin Kasan,Russia,1305.0
+364.0,Sigma OlmÃ¼tz,Czech Republic,1304.0
+365.0,Esteghlal F.C.,Iran,1303.0
+366.0,Gaborone Utd,Botswana,1303.0
+368.0,Yangon Utd,Myanmar,1302.0
+367.0,TSV Hartberg,Austria,1302.0
+369.0,Sepahan,Iran,1301.0
+370.0,AC Le Havre,France,1301.0
+372.0,Valur ReykjavÃ­k,Iceland,1300.0
+371.0,Al-Ain FC,United Arab Emirates,1300.0
+373.0,Kitchee,Hong Kong,1299.0
+374.0,Monastir,Tunisia,1299.0
+377.0,Otoho d'Oyo,Congo,1298.0
+375.0,Vardar Skopje,North Macedonia,1298.0
+376.0,Piast Gliwice,Poland,1298.0
+378.0,Randers FC,Denmark,1297.0
+384.0,Al Wasl,United Arab Emirates,1296.0
+383.0,Motherwell FC,Scotland,1296.0
+380.0,Dordoi Bishkek,Kyrgyzstan,1296.0
+385.0,AS Vita Club,Congo Dr,1296.0
+382.0,Go Ahead Eagles,Netherlands,1296.0
+381.0,Robinhood,Surinam,1296.0
+379.0,ASEC Mimosas,Cote D Ivoire,1296.0
+386.0,Real Oviedo,Spain,1295.0
+392.0,FK Neman Grodno,Belarus,1294.0
+387.0,APR,Rwanda,1294.0
+388.0,KF Drita,Kosovo,1294.0
+391.0,GD Estoril Praia,Portugal,1294.0
+389.0,FC Urartu,Armenia,1294.0
+390.0,Estudiantes,Argentina,1294.0
+396.0,DVSC,Hungary,1293.0
+393.0,Club Africain,Tunisia,1293.0
+394.0,Talleres Cordoba,Argentina,1293.0
+395.0,FC Arouca,Portugal,1293.0
+397.0,Herediano,Costa Rica,1292.0
+398.0,Primeiro de Agosto,Angola,1292.0
+400.0,Al-Muharraq,Bahrain,1292.0
+399.0,USM Alger,Algeria,1292.0
+403.0,Big Bullets,Malawi,1291.0
+401.0,Bantu,Lesotho,1291.0
+402.0,Anorthosis Famagusta,Cyprus,1291.0
+404.0,U. de Deportes,Peru,1291.0
+406.0,Inter Turku,Finland,1290.0
+405.0,BK HÃ¤cken,Sweden,1290.0
+407.0,Cliftonville FC,Northern Ireland,1290.0
+410.0,UE Santa Coloma,Andorra,1289.0
+411.0,Azam,Tanzania,1289.0
+409.0,IFK GÃ¶teborg,Sweden,1289.0
+408.0,The Strongest,Bolivia,1289.0
+412.0,SCO Angers,France,1288.0
+413.0,Al Zawraa,Iraq,1287.0
+416.0,Matlama,Lesotho,1286.0
+415.0,Colo Colo,Chile,1286.0
+414.0,Dinamo Batumi,Georgia,1286.0
+418.0,Vllaznia ShkodÃ«r,Albania,1285.0
+419.0,FK Vojvodina,Serbia,1285.0
+417.0,CF Pachuca,Mexico,1285.0
+421.0,B36 TÃ³rshavn,Faroe Islands,1284.0
+420.0,Constantine,Algeria,1284.0
+422.0,Kryvbas Kryvyj Rih,Ukraine,1283.0
+426.0,UMF Stjarnan,Iceland,1283.0
+425.0,Urawa Red Diamonds,Japan,1283.0
+424.0,PHC Zebras,Bermuda,1283.0
+423.0,UNAM Pumas,Mexico,1283.0
+429.0,Svay Rieng,Cambodia,1282.0
+427.0,FK Sileks Kratovo,North Macedonia,1282.0
+428.0,Zalaegerszegi TE FC,Hungary,1282.0
+430.0,SC Heerenveen,Netherlands,1281.0
+431.0,FC Lausanne-Sport,Switzerland,1281.0
+432.0,Al Arabi,Kuwait,1281.0
+433.0,FC Moreirense,Portugal,1280.0
+434.0,Al Hussein,Jordan,1280.0
+437.0,VaraÅ¾din,Croatia,1279.0
+436.0,Beitar Jerusalem,Israel,1279.0
+435.0,Al Seeb,Oman,1279.0
+441.0,FK Kauno Å½algiris,Lithuania,1277.0
+440.0,FC Ballkani,Kosovo,1277.0
+438.0,Phnom Penh Crown,Cambodia,1277.0
+442.0,Power Dynamos,Zambia,1277.0
+439.0,Akhmat Grozny,Russia,1277.0
+443.0,Kairat Almaty,Kazakhstan,1276.0
+444.0,Ulsan HD,Korea Republic,1276.0
+447.0,FC ProgrÃ¨s Niederkorn,Luxembourg,1275.0
+445.0,Shanghai Port,China Pr,1275.0
+446.0,Samsunspor,Turkey,1275.0
+448.0,Philadelphia Union,United States,1274.0
+450.0,Zira FK,Azerbaijan,1273.0
+449.0,Fredrikstad FK,Norway,1273.0
+453.0,Persib,Indonesia,1272.0
+451.0,NSÃ RunavÃ­k,Faroe Islands,1272.0
+452.0,Stade Malien,Mali,1272.0
+454.0,FC Cincinnati,United States,1271.0
+455.0,FC ZÃ¼rich,Switzerland,1271.0
+457.0,CSKA 1948 Sofia,Bulgaria,1270.0
+456.0,Mount Pleasant,Jamaica,1270.0
+458.0,Al-Rifaa,Bahrain,1270.0
+461.0,SÃ¸nderjyske,Denmark,1269.0
+460.0,NÃµmme Kalju,Estonia,1269.0
+459.0,FC Luzern,Switzerland,1269.0
+463.0,Horoya,Guinea,1268.0
+465.0,UD Songo,Mozambique,1268.0
+464.0,Tolima,Colombia,1268.0
+462.0,Jwaneng Galaxy,Botswana,1268.0
+467.0,ZagÅÄbie Lubin,Poland,1267.0
+466.0,Standard LÃ¼ttich,Belgium,1267.0
+470.0,VeleÅ¾ Mostar,Bosnia Herzegovina,1266.0
+468.0,PFK Olexandrija,Ukraine,1266.0
+469.0,VÃ¥lerenga IF,Norway,1266.0
+474.0,FC Tokyo,Japan,1265.0
+473.0,Paide Linnameeskond,Estonia,1265.0
+471.0,Sabah FK,Azerbaijan,1265.0
+472.0,Bragantino,Brazil,1265.0
+475.0,Santos,Brazil,1265.0
+476.0,Gil Vicente,Portugal,1264.0
+477.0,NK Bravo,Slovenia,1263.0
+478.0,Silver Strikers,Malawi,1263.0
+479.0,Casa Pia AC,Portugal,1262.0
+480.0,Zimbru ChiÈinÄu,Moldova,1262.0
+482.0,GAIS GÃ¶teborg,Sweden,1262.0
+481.0,Abdish-Ata,Kyrgyzstan,1262.0
+481.0,Abdysh-Ata,Kyrgyzstan,1262.0
+485.0,Nagoya Grampus,Japan,1261.0
+486.0,Al-Merreikh,Sudan,1261.0
+487.0,FC Vaduz,Switzerland,1261.0
+484.0,Motor Lublin,Poland,1261.0
+488.0,Melbourne City,Australia,1261.0
+483.0,Cerezo Osaka,Japan,1261.0
+489.0,Istiqlol Dushanbe,Tajikistan,1260.0
+490.0,Vancouver Whitecaps,United States,1259.0
+491.0,FC Sion,Switzerland,1259.0
+492.0,Los Angeles Galaxy,United States,1259.0
+494.0,Al Masry,Egypt,1258.0
+493.0,Cerro Porteno,Paraguay,1258.0
+495.0,Abahani Limited,Bangladesh,1258.0
+499.0,Real EstelÃ­ FC,Nicaragua,1257.0
+497.0,Å½eljezniÄar Sarajevo,Bosnia Herzegovina,1257.0
+496.0,VÃ©lez SÃ¡rsfield,Argentina,1257.0
+498.0,Istra 1961,Croatia,1257.0
+500.0,Gor Mahia,Kenya,1256.0
+503.0,Hibernians FC,Malta,1256.0
+501.0,FC Hegelmann,Lithuania,1256.0
+502.0,FK Teplice,Czech Republic,1256.0
+504.0,Al Shabab,Saudi Arabia,1255.0
+508.0,Arkadag,Turkmenistan,1255.0
+505.0,Al Sharjah,United Arab Emirates,1255.0
+507.0,Pakhtakor,Uzbekistan,1255.0
+506.0,Botev Plovdiv,Bulgaria,1255.0
+509.0,Alanyaspor,Turkey,1254.0
+510.0,OH Leuven,Belgium,1254.0
+513.0,Ãjpest,Hungary,1253.0
+511.0,CS Sfaxien,Tunisia,1253.0
+512.0,Slaven Belupo,Croatia,1253.0
+514.0,Al Ahly Benghazi,Libya,1253.0
+515.0,Al Ittihad,Libya,1252.0
+516.0,Sorja Luhansk,Ukraine,1252.0
+518.0,Cibao,Dominican Republic,1251.0
+517.0,FC Birkirkara,Malta,1251.0
+521.0,Coleraine FC,Northern Ireland,1250.0
+522.0,KS Egnatia,Albania,1250.0
+519.0,GKS Katowice,Poland,1250.0
+520.0,Ind. Medellin,Colombia,1250.0
+523.0,Orlando City,United States,1250.0
+525.0,FC Seoul,Korea Republic,1249.0
+528.0,US Cremonese,Italy,1249.0
+527.0,KS Cracovia,Poland,1249.0
+526.0,SP Tre Penne,San Marino,1249.0
+524.0,Dinamo Bukarest,Romania,1249.0
+531.0,GÃ³rnik Zabrze,Poland,1248.0
+529.0,Tobyl Qostanai,Kazakhstan,1248.0
+533.0,Millonarios,Colombia,1248.0
+532.0,Al Wehdat,Jordan,1248.0
+530.0,Swift Hesperingen,Luxembourg,1248.0
+540.0,NK Å iroki Brijeg,Bosnia Herzegovina,1247.0
+537.0,Farul Constanta,Romania,1247.0
+534.0,1. FC SlovÃ¡cko,Czech Republic,1247.0
+535.0,Sarpsborg 08,Norway,1247.0
+536.0,Independiente,Argentina,1247.0
+541.0,AC Virtus,San Marino,1247.0
+539.0,Township Rollers,Botswana,1247.0
+538.0,New York City,United States,1247.0
+544.0,FC Paris,France,1246.0
+542.0,St Eloi Lupopo,Congo Dr,1246.0
+543.0,Konyaspor,Turkey,1246.0
+545.0,CD Santa Clara,Portugal,1246.0
+548.0,Gwangju FC,Korea Republic,1245.0
+547.0,Aigle Noir FC,Burundi,1245.0
+546.0,Municipal,Guatemala,1245.0
+550.0,Mighty Wanderers,Malawi,1244.0
+552.0,Daegu FC,Korea Republic,1244.0
+549.0,Djoliba,Mali,1244.0
+551.0,Aguila,El Salvador,1244.0
+553.0,Foolad,Iran,1244.0
+556.0,MFK RuÅ¾omberok,Slovakia,1243.0
+555.0,KasÄ±mpaÅa Istanbul,Turkey,1243.0
+554.0,Mirassol,Brazil,1243.0
+562.0,Atl. Nacional,Colombia,1242.0
+561.0,Chengdu Rongcheng,China Pr,1242.0
+557.0,Al-Taawon,Saudi Arabia,1242.0
+559.0,FK Isloch Minsk,Belarus,1242.0
+558.0,Lioli,Lesotho,1242.0
+560.0,Bohemians Dublin,Ireland Republic,1242.0
+564.0,Gomel,Belarus,1241.0
+566.0,Lechia GdaÅsk,Poland,1241.0
+563.0,FO Å½P PodbrezovÃ¡,Slovakia,1241.0
+565.0,NeftÃ§i Baku,Azerbaijan,1241.0
+569.0,Fortuna Sittard,Netherlands,1240.0
+567.0,KA Akureyri,Iceland,1240.0
+568.0,Sligo Rovers,Ireland Republic,1240.0
+572.0,Lok. Zagreb,Croatia,1239.0
+570.0,Bahia,Brazil,1239.0
+571.0,Al-Faisaly Amman,Jordan,1239.0
+574.0,Kara,Togo,1238.0
+573.0,Sporting Cristal,Peru,1238.0
+580.0,FK MladÃ¡ Boleslav,Czech Republic,1237.0
+579.0,Baltika,Russia,1237.0
+575.0,KisvÃ¡rda FC,Hungary,1237.0
+578.0,Sliema Wanderers,Malta,1237.0
+576.0,FC Valletta,Malta,1237.0
+577.0,Motagua,Honduras,1237.0
+582.0,Vitoria,Brazil,1236.0
+581.0,Atletic Escaldes,Andorra,1236.0
+583.0,FUS Rabat,Morocco,1236.0
+586.0,Silkeborg IF,Denmark,1235.0
+585.0,Slavia Sofia,Bulgaria,1235.0
+584.0,FC Rio Ave,Portugal,1235.0
+589.0,FC Metz,France,1234.0
+588.0,Defensa y Justicia,Argentina,1234.0
+590.0,DVTK,Hungary,1234.0
+587.0,Junior,Colombia,1234.0
+591.0,Penybont FC,Wales,1233.0
+594.0,Gangwon FC,Korea Republic,1232.0
+593.0,Dynamo Brest,Belarus,1232.0
+592.0,Selangor,Malaysia,1232.0
+595.0,Antalyaspor,Turkey,1231.0
+596.0,U. Catolica,Ecuador,1231.0
+599.0,NK Osijek,Croatia,1230.0
+601.0,Sagrada,Angola,1230.0
+597.0,Olimpia Asuncion,Paraguay,1230.0
+600.0,Radomiak Radom,Poland,1230.0
+598.0,Saint-Denis,Reunion,1230.0
+605.0,Otelul,Romania,1229.0
+602.0,Setif,Algeria,1229.0
+606.0,UTA Arad,Romania,1229.0
+604.0,Tishreen,Syria,1229.0
+603.0,African Stars,Namibia,1229.0
+608.0,LNZ Cherkasy,Ukraine,1228.0
+607.0,Sydney FC,Australia,1228.0
+612.0,GuaranÃ­,Paraguay,1228.0
+611.0,Hapoel Haifa,Israel,1228.0
+610.0,PEC Zwolle,Netherlands,1228.0
+609.0,Franciscain,Martinique,1228.0
+615.0,Stellenbosch,South Africa,1227.0
+614.0,Pathum United,Thailand,1227.0
+613.0,Hapoel Tel Aviv,Israel,1227.0
+616.0,Shanghai Shenhua,China Pr,1227.0
+617.0,FK Panevezys,Lithuania,1226.0
+618.0,Barcelona SC,Ecuador,1226.0
+619.0,Young Buffaloes,Swaziland,1225.0
+621.0,Kaizer Chiefs,South Africa,1225.0
+620.0,Bashundara Kings,Bangladesh,1225.0
+622.0,FK BuduÄnost,Montenegro,1225.0
+624.0,Vasco,Brazil,1224.0
+623.0,La Tamponnaise,Reunion,1224.0
+625.0,MTK Budapest,Hungary,1224.0
+626.0,Al Qadisiya,Kuwait,1224.0
+627.0,Alianza FC,El Salvador,1223.0
+632.0,Beijing Guoan,China Pr,1222.0
+633.0,Kashiwa Reysol,Japan,1222.0
+629.0,Club LeÃ³n,Mexico,1222.0
+630.0,Ceara,Brazil,1222.0
+628.0,Korona Kielce,Poland,1222.0
+631.0,Always Ready,Bolivia,1222.0
+637.0,Rosario Central,Argentina,1221.0
+636.0,TSC,Serbia,1221.0
+634.0,A. Lima,Peru,1221.0
+635.0,Odense BK,Denmark,1221.0
+639.0,Once Caldas,Colombia,1220.0
+640.0,Europa FC,Gibraltar,1220.0
+641.0,CA San Lorenzo,Argentina,1220.0
+638.0,Teuta DurrÃ«s,Albania,1220.0
+642.0,Kayserispor,Turkey,1219.0
+645.0,U. De Chile,Chile,1219.0
+644.0,New York Red Bulls,United States,1219.0
+643.0,Al Nahda,Oman,1219.0
+648.0,ASC Kara,Togo,1218.0
+647.0,Motema Pembe,Congo Dr,1218.0
+649.0,Krylja Sowetow Samara,Russia,1218.0
+646.0,Saoura,Algeria,1218.0
+652.0,Akron Togliatti,Russia,1217.0
+651.0,Comunicaciones,Guatemala,1217.0
+653.0,Port MTI FC,Thailand,1217.0
+655.0,GÅ¼ira United,Malta,1217.0
+650.0,FK SÅ«duva,Lithuania,1217.0
+656.0,Rayon Sport,Rwanda,1216.0
+657.0,ASAS,Djibouti,1216.0
+659.0,Libertad,Paraguay,1215.0
+658.0,Lokomotive Plovdiv,Bulgaria,1215.0
+662.0,Red Arrows,Zambia,1313.4
+664.0,Gimcheon Sangmu,Korea Republic,1214.0
+665.0,FK Novi Pazar,Serbia,1214.0
+666.0,Argentinos Juniors,Argentina,1214.0
+660.0,SP Tre Fiori,San Marino,1214.0
+661.0,Safi,Morocco,1214.0
+663.0,Jaraaf,Senegal,1214.0
+669.0,Real Bamako,Mali,1213.0
+668.0,Samgurali,Georgia,1213.0
+667.0,Al-Nasr,Libya,1213.0
+670.0,Central Cordoba,Argentina,1212.0
+671.0,Defence Force,Lesotho,1212.0
+672.0,Gol Gohar,Iran,1211.0
+673.0,Hanoi FC,Vietnam,1211.0
+674.0,Halmstads BK,Sweden,1210.0
+675.0,Tusker,Kenya,1210.0
+680.0,EyÃ¼pspor,Turkey,1209.0
+679.0,Real Salt Lake,United States,1209.0
+678.0,Portland Timbers,United States,1209.0
+676.0,MFK KarvinÃ¡,Czech Republic,1209.0
+677.0,KF Tirana,Albania,1209.0
+683.0,DiriangÃ©n FC,Nicaragua,1208.0
+682.0,Ordabasy Shymkent,Kazakhstan,1208.0
+681.0,Mangasport,Gabon,1208.0
+684.0,Zesco Utd,Zambia,1207.0
+685.0,AEL Limassol,Cyprus,1207.0
+686.0,Maccabi Netanja,Israel,1207.0
+690.0,KaragÃ¼mrÃ¼k,Turkey,1206.0
+689.0,Cotonsport,Cameroon,1206.0
+687.0,Port,Djibouti,1206.0
+688.0,HamKam,Norway,1206.0
+694.0,Ãaykur Rizespor,Turkey,1205.0
+691.0,Platinum,Zimbabwe,1205.0
+693.0,Sandefjord Fotball,Norway,1205.0
+692.0,Charlotte,United States,1205.0
+696.0,Sochi,Russia,1204.0
+697.0,NyÃ­regyhÃ¡za,Hungary,1204.0
+695.0,St. George,Ethiopia,1204.0
+700.0,Alay Osh,Kyrgyzstan,1203.0
+701.0,Kristiansund BK,Norway,1203.0
+698.0,Atl. Tucuman,Argentina,1203.0
+699.0,Kampala City,Uganda,1203.0
+706.0,GÃ¶ztepe Izmir,Turkey,1202.0
+704.0,Radnicki 1923,Serbia,1202.0
+702.0,UNA Strassen,Luxembourg,1202.0
+703.0,Dakota,Aruba,1202.0
+705.0,Rukh Lviv,Ukraine,1202.0
+707.0,Zakho,Iraq,1201.0
+709.0,Melgar,Peru,1200.0
+710.0,Bohemians Prag,Czech Republic,1200.0
+708.0,Al Talaba,Iraq,1200.0
+711.0,FK ÄukariÄki,Serbia,1200.0
+712.0,Stade Tunisien,Tunisia,1199.0
+713.0,FC Hermannstadt,Romania,1198.0
+714.0,Dender,Belgium,1198.0
+715.0,IFK NorrkÃ¶ping,Sweden,1197.0
+720.0,Dynamo Makhachkala,Russia,1196.0
+718.0,Telstar,Netherlands,1196.0
+719.0,America De Cali,Colombia,1196.0
+717.0,FK AqtÃ¶be,Kazakhstan,1196.0
+716.0,North Village Rams,Bermuda,1196.0
+724.0,StrÃ¸msgodset IF,Norway,1195.0
+726.0,Radomlje,Slovenia,1195.0
+725.0,Pamplemousses,Mauritius,1195.0
+721.0,Petrolul,Romania,1195.0
+722.0,VÃ¤rnamo,Sweden,1195.0
+723.0,Altyn Asyr,Turkmenistan,1195.0
+728.0,Grasshoppers ZÃ¼rich,Switzerland,1194.0
+730.0,Marathon,Honduras,1194.0
+731.0,Aucas,Ecuador,1194.0
+729.0,Royal Leopards,Swaziland,1194.0
+735.0,Cartagines,Costa Rica,1193.0
+733.0,Al Khalidiyah,Bahrain,1193.0
+734.0,Coton FC,Benin,1193.0
+732.0,Real Banjul,Gambia,1193.0
+738.0,Vaasa PS,Finland,1192.0
+741.0,Haverfordwest County,Wales,1192.0
+740.0,Sekhukhune,South Africa,1192.0
+739.0,Rivers United,Nigeria,1192.0
+737.0,Zhejiang Professional,China Pr,1192.0
+742.0,FH HafnarfjÃ¶rdur,Iceland,1192.0
+736.0,Lok. Sofia,Bulgaria,1192.0
+746.0,Santa Fe,Colombia,1191.0
+747.0,Flambeau du Centre,Burundi,1191.0
+743.0,Levadiakos,Greece,1191.0
+745.0,Alashkert Martuni,Armenia,1191.0
+744.0,Minnesota United,United States,1191.0
+751.0,Tevragh-Zeina,Mauritania,1190.0
+748.0,Vital'O FC,Burundi,1190.0
+749.0,CA Tigre,Argentina,1190.0
+750.0,Ngezi Platinum,Zimbabwe,1190.0
+757.0,Mbabane Swallows,Swaziland,1189.0
+755.0,FC Aberdeen,Scotland,1189.0
+754.0,Bo Rangers,Sierra Leone,1189.0
+752.0,Black Bulls,Mozambique,1189.0
+753.0,Maghreb Fez,Morocco,1189.0
+756.0,Antigua,Guatemala,1189.0
+759.0,Dinamo Tirana,Albania,1188.0
+758.0,New England Revolution,United States,1188.0
+761.0,Wiliete,Angola,1185.0
+760.0,Marsaxlokk FC,Malta,1185.0
+762.0,Grenades,Antigua And Barbuda,1184.0
+765.0,Gimnasia y Esgrima La Plata,Argentina,1184.0
+764.0,Dep. TÃ¡chira,Venezuela,1184.0
+763.0,Jeju SK,Korea Republic,1184.0
+769.0,Rangers Int'l,Nigeria,1183.0
+766.0,Kolos Kovalivka,Ukraine,1183.0
+768.0,WisÅa PÅock,Poland,1183.0
+767.0,Crusaders FC,Northern Ireland,1183.0
+775.0,LCS,Lesotho,1182.0
+770.0,RAAL La Louviere,Belgium,1182.0
+773.0,AF Elbasani,Albania,1182.0
+772.0,Nasaf Qarshi,Uzbekistan,1182.0
+771.0,Ratchaburi,Thailand,1182.0
+774.0,Cardiff Metropolitan,Wales,1182.0
+778.0,FC Minsk,Belarus,1181.0
+776.0,Coquimbo,Chile,1181.0
+777.0,Estrela Amadora,Portugal,1181.0
+782.0,Dynamos,Zimbabwe,1180.0
+784.0,FC Fredericia,Denmark,1180.0
+781.0,Bucaramanga,Colombia,1180.0
+783.0,Anyang,Korea Republic,1180.0
+780.0,HNK Gorica,Croatia,1180.0
+779.0,CA HuracÃ¡n,Argentina,1180.0
+788.0,FC Arges,Romania,1179.0
+785.0,Arnett Gardens,Jamaica,1179.0
+786.0,Muangthong,Thailand,1179.0
+787.0,Bnei Sachnin,Israel,1179.0
+793.0,Terengganu,Malaysia,1178.0
+789.0,Al-Ittihad Aleppo,Syria,1178.0
+791.0,Musongati FC,Burundi,1178.0
+792.0,Duhok,Iraq,1178.0
+790.0,Arka Gdynia,Poland,1178.0
+796.0,Hapoel Jerusalem,Israel,1177.0
+797.0,LISCR FC,Liberia,1177.0
+794.0,Lee Man Warriors,Hong Kong,1177.0
+799.0,Nashville SC,United States,1177.0
+798.0,Dundee United,Scotland,1177.0
+801.0,Bala Town,Wales,1177.0
+800.0,Excelsior Rotterdam,Netherlands,1177.0
+795.0,Karpaty Lviv,Ukraine,1177.0
+802.0,Daejeon,Korea Republic,1176.0
+803.0,Grazer AK,Austria,1176.0
+804.0,Falkirk,Scotland,1176.0
+809.0,Weymouth Wales,Barbados,1175.0
+806.0,KR ReykjavÃ­k,Iceland,1175.0
+813.0,Mohammedan,Bangladesh,1175.0
+805.0,CA Belgrano de CÃ³rdoba,Argentina,1175.0
+807.0,Oran,Algeria,1175.0
+808.0,GenÃ§lerbirliÄi,Turkey,1175.0
+811.0,FK Sutjeska NikÅ¡iÄ,Montenegro,1175.0
+812.0,Drogheda,Ireland Republic,1175.0
+810.0,Degerfors IF,Sweden,1175.0
+817.0,FC KoÅ¡ice,Slovakia,1174.0
+818.0,KFUM Oslo,Norway,1174.0
+814.0,Posusje,Bosnia Herzegovina,1174.0
+815.0,OFI Kreta,Greece,1174.0
+816.0,FC St. Mirren,Scotland,1174.0
+824.0,AmaZulu,South Africa,1173.0
+821.0,Ind. Rivadavia,Argentina,1173.0
+822.0,Atromitos,Greece,1173.0
+819.0,Juventude,Brazil,1173.0
+820.0,Gaziantep,Turkey,1173.0
+823.0,FK Pardubice,Czech Republic,1173.0
+826.0,Safa,Lebanon,1172.0
+825.0,Xelaju,Guatemala,1172.0
+829.0,ASGNN,Niger,1171.0
+828.0,Al-Jazira,United Arab Emirates,1171.0
+827.0,CD Godoy Cruz,Argentina,1171.0
+832.0,Nkana,Zambia,1170.0
+831.0,Komarno,Slovakia,1170.0
+830.0,FC Rangers,Andorra,1170.0
+839.0,St. Louis City,United States,1169.0
+835.0,Suwon FC,Korea Republic,1169.0
+837.0,Pari NN,Russia,1169.0
+838.0,FK Orenburg,Russia,1169.0
+834.0,Bravos do Maquis,Angola,1169.0
+833.0,Dandy Town Hornets,Bermuda,1169.0
+836.0,Diables Noirs,Congo,1169.0
+841.0,Real Espana,Honduras,1168.0
+845.0,Cote d'Or,Seychelles,1168.0
+844.0,Luis Angel Firpo,El Salvador,1168.0
+843.0,Atletico Pantoja,Dominican Republic,1168.0
+842.0,Colorado Rapids,United States,1168.0
+846.0,Club Necaxa,Mexico,1168.0
+840.0,Jeanne d'Arc,Reunion,1168.0
+847.0,FC Dallas,United States,1167.0
+850.0,BW Linz,Austria,1167.0
+849.0,Paradou AC,Algeria,1167.0
+848.0,Barry,Wales,1167.0
+851.0,FC Loto,Benin,1166.0
+853.0,WSG Tirol,Austria,1166.0
+852.0,Zeleznicar Pancevo,Serbia,1166.0
+854.0,Al-Gharafa,Qatar,1165.0
+856.0,BEA Mountain,Liberia,1164.0
+857.0,Avispa Fukuoka,Japan,1164.0
+855.0,Jeunesse d'Esch,Luxembourg,1164.0
+858.0,Newell's Old Boys,Argentina,1163.0
+859.0,UniÃ³n Santa Fe,Argentina,1163.0
+865.0,Foullah Edifice,Chad,1162.0
+866.0,Zob Ahan,Iran,1162.0
+862.0,Plaza Amador,Panama,1162.0
+864.0,NK Veres Rivne,Ukraine,1162.0
+863.0,Siauliai FA,Lithuania,1162.0
+867.0,Al Naft,Iraq,1162.0
+861.0,Asante Kotoko,Ghana,1162.0
+860.0,Slavia Mozyr,Belarus,1162.0
+868.0,Villa,Uganda,1161.0
+871.0,Caernarfon Town,Wales,1161.0
+870.0,Atlanta Utd,United States,1161.0
+872.0,SCR Altach,Austria,1161.0
+869.0,Galway,Ireland Republic,1161.0
+874.0,SV Ried,Austria,1160.0
+875.0,Plateau,Nigeria,1160.0
+873.0,Coban Imperial,Guatemala,1160.0
+876.0,Heracles Almelo,Netherlands,1160.0
+881.0,Al Jaish,Syria,1159.0
+879.0,Taiwan Steel F.C.,Chinese Taipei,1159.0
+878.0,CF Montreal,United States,1159.0
+880.0,KF Gjilani,Kosovo,1159.0
+877.0,Widzew Lodz,Poland,1159.0
+883.0,Academie de FAD,Cote D Ivoire,1158.0
+891.0,Dep. Riestra,Argentina,1158.0
+887.0,US Gendarmerie,Niger,1158.0
+889.0,Platense,Argentina,1158.0
+890.0,Atlas Guadalajara,Mexico,1158.0
+886.0,Viettel,Vietnam,1158.0
+882.0,DPMM,Malaysia,1158.0
+885.0,Modern Sport,Egypt,1158.0
+888.0,Mondorf,Luxembourg,1158.0
+884.0,Nacional AsunciÃ³n,Paraguay,1158.0
+897.0,Carabobo,Venezuela,1157.0
+894.0,Kiryat Shmona,Israel,1157.0
+892.0,Club Tijuana,Mexico,1157.0
+895.0,Pisa SC,Italy,1157.0
+893.0,Enyimba,Nigeria,1157.0
+896.0,Suwon Bluewings,Korea Republic,1157.0
+899.0,FK DeÄic Tuzi,Montenegro,1156.0
+900.0,ML Vitebsk,Belarus,1156.0
+898.0,Costa do Sol,Mozambique,1156.0
+901.0,Racing Luxemburg,Luxembourg,1156.0
+903.0,Al Akhdar,Libya,1155.0
+902.0,Aguilas,Colombia,1155.0
+904.0,Zhenis,Kazakhstan,1155.0
+906.0,Emelec,Ecuador,1154.0
+905.0,Al-Rayyan,Qatar,1154.0
+907.0,Leopard,Congo,1154.0
+910.0,Watanga,Liberia,1153.0
+909.0,FC Groningen,Netherlands,1153.0
+912.0,Dungannon Swifts,Northern Ireland,1153.0
+908.0,Balti,Moldova,1153.0
+911.0,FC Winterthur,Switzerland,1153.0
+915.0,Ãrgryte IS,Sweden,1152.0
+919.0,AC Oulu,Finland,1152.0
+920.0,Barracas Central,Argentina,1152.0
+918.0,Interclube,Angola,1152.0
+914.0,Medeama,Ghana,1152.0
+921.0,AS TrenÄÃ­n,Slovakia,1152.0
+913.0,Bumamuru FC,Burundi,1152.0
+917.0,Fagiano Okayama,Japan,1152.0
+916.0,FK Wizebsk,Belarus,1152.0
+923.0,Navbahor Namangan,Uzbekistan,1151.0
+922.0,Kyoto Sanga,Japan,1151.0
+924.0,KF Malisheva,Kosovo,1151.0
+925.0,Inter Moengotapoe,Surinam,1151.0
+926.0,Kakamega Homeboyz,Kenya,1150.0
+927.0,Portmore,Jamaica,1150.0
+932.0,Centre Chiefs,Botswana,1149.0
+929.0,AtlÃ©tico San Luis,Mexico,1149.0
+928.0,Palestino,Chile,1149.0
+934.0,Cavalier,Jamaica,1149.0
+930.0,Ferroviario Beira,Mozambique,1149.0
+933.0,Nacional Potosi,Bolivia,1149.0
+931.0,FK Haugesund,Norway,1149.0
+939.0,Saint-Pauloise,Reunion,1148.0
+937.0,Visakha,Cambodia,1148.0
+936.0,Rahimo,Burkina Faso,1148.0
+935.0,Leopards,Kenya,1148.0
+935.0,AFC Leopards,Kenya,1148.0
+938.0,AS Douanes,Burkina Faso,1148.0
+940.0,Tokyo Verdy,Japan,1148.0
+942.0,Chicken Inn,Zimbabwe,1147.0
+941.0,FC Ashdod,Israel,1147.0
+943.0,CD Tondela,Portugal,1147.0
+944.0,Al Hilal Benghazi,Libya,1147.0
+947.0,Zlin,Czech Republic,1146.0
+945.0,Botosani,Romania,1146.0
+948.0,Green Mamba,Swaziland,1146.0
+949.0,Difaa El Jadidi,Morocco,1146.0
+951.0,Hearts Of Oak,Ghana,1146.0
+946.0,Devonshire Cougars,Bermuda,1146.0
+950.0,Teungueth,Senegal,1146.0
+953.0,Waterford,Ireland Republic,1145.0
+954.0,Polokwane,South Africa,1145.0
+955.0,TS Galaxy,South Africa,1145.0
+952.0,Tai Po,Hong Kong,1145.0
+956.0,IF Gnistan,Finland,1144.0
+962.0,FC Prishtina,Kosovo,1144.0
+959.0,AFS,Portugal,1144.0
+961.0,Douane,Mauritania,1144.0
+960.0,Termalica Bruk-Bet,Poland,1144.0
+957.0,FC Kilmarnock,Scotland,1144.0
+958.0,Hafia,Guinea,1144.0
+963.0,Smouha,Egypt,1144.0
+965.0,Generation F.,Senegal,1143.0
+967.0,IF Brommapojkarna,Sweden,1143.0
+964.0,San Pedro,Cote D Ivoire,1143.0
+966.0,Al Qadsiah,Saudi Arabia,1143.0
+968.0,La Guaira,Venezuela,1142.0
+971.0,Defensor Sp.,Uruguay,1142.0
+970.0,Nigelec,Niger,1142.0
+969.0,Al-Ettifaq,Saudi Arabia,1142.0
+973.0,FC JuÃ¡rez,Mexico,1141.0
+972.0,Falcons,Mongolia,1141.0
+979.0,Chlef,Algeria,1140.0
+980.0,Golden Arrows,South Africa,1140.0
+974.0,Foresters FC,Seychelles,1140.0
+978.0,Dreams,Ghana,1140.0
+977.0,Henan Songshan Longmen,China Pr,1140.0
+976.0,Waterhouse,Jamaica,1140.0
+975.0,Remo Stars,Nigeria,1140.0
+982.0,PFC Beroe,Bulgaria,1139.0
+984.0,Meshakhte Tkibuli,Georgia,1139.0
+983.0,Port Louis,Mauritius,1139.0
+985.0,Bendel,Nigeria,1139.0
+986.0,Alverca,Portugal,1139.0
+981.0,Michalovce,Slovakia,1139.0
+987.0,Austin FC,United States,1138.0
+989.0,Muras United,Kyrgyzstan,1138.0
+988.0,SV Zulte Waregem,Belgium,1138.0
+991.0,Cong An Ha Noi,Vietnam,1138.0
+993.0,Mogadishu City,Somalia,1136.0
+994.0,ASFAN,Niger,1136.0
+992.0,NÅ  Mura,Slovenia,1136.0
+997.0,Van,Armenia,1135.0
+999.0,Csikszereda M. Ciuc,Romania,1135.0
+998.0,Metalist 1925,Ukraine,1135.0
+996.0,Telavi,Georgia,1135.0
+995.0,Borneo,Indonesia,1135.0
+1004.0,Bandari,Kenya,1134.0
+1002.0,Asteras Tripolis,Greece,1134.0
+1005.0,Melbourne Victory,Australia,1134.0
+1003.0,NAC Breda,Netherlands,1134.0
+1001.0,Nam Dinh,Vietnam,1134.0
+1000.0,Miguelito,Panama,1134.0
+1007.0,Newroz,Iraq,1133.0
+1009.0,Police FC,Kenya,1133.0
+1011.0,Mazatlan FC,Mexico,1133.0
+1008.0,Ahal,Turkmenistan,1133.0
+1006.0,LMPS,Lesotho,1133.0
+1010.0,Siwelele,South Africa,1133.0
+1012.0,Dundee FC,Scotland,1132.0
+1015.0,Houston Dynamo,United States,1131.0
+1019.0,Le Messager FC,Burundi,1131.0
+1017.0,MacarÃ¡,Ecuador,1131.0
+1016.0,RadniÄki NiÅ¡,Serbia,1131.0
+1014.0,Radnik Bijeljina,Bosnia Herzegovina,1131.0
+1018.0,Tianjin Jinmen Tiger,China Pr,1131.0
+1013.0,Orapa United,Botswana,1131.0
+1021.0,FC Ulaanbaatar,Mongolia,1130.0
+1022.0,FC Gareji Sagarejo,Georgia,1130.0
+1023.0,Aluminium Arak,Iran,1130.0
+1020.0,ÃA Akranes,Iceland,1130.0
+1026.0,Orense,Ecuador,1129.0
+1028.0,CA Bizertin,Tunisia,1129.0
+1024.0,Khenchela,Algeria,1129.0
+1027.0,Binga,Mali,1129.0
+1025.0,Dukla Prag,Czech Republic,1129.0
+1029.0,Liverpool M.,Uruguay,1128.0
+1033.0,Kano,Nigeria,1128.0
+1031.0,FK Sluzk,Belarus,1128.0
+1034.0,Geylang,Singapore,1128.0
+1035.0,Olympique Akbou,Algeria,1128.0
+1036.0,FF Jaro,Finland,1128.0
+1030.0,Kabwe,Zambia,1128.0
+1032.0,Mohun Bagan,India,1128.0
+1037.0,KF Dukagjini,Kosovo,1128.0
+1042.0,BUL,Uganda,1127.0
+1038.0,Lijabatho,Lesotho,1127.0
+1043.0,Riteriai,Lithuania,1127.0
+1040.0,Rewa,Fiji,1127.0
+1041.0,Dekedda,Somalia,1127.0
+1041.0,Dekedaha,Somalia,1127.0
+1039.0,Mushuc Runa,Ecuador,1127.0
+1046.0,Manica,Zimbabwe,1126.0
+1047.0,Pereira,Colombia,1126.0
+1048.0,URA SC,Uganda,1126.0
+1045.0,FC Spaeri Tiflis,Georgia,1126.0
+1044.0,Bibiani Gold Stars,Ghana,1126.0
+1051.0,Stade d'Abidjan,Cote D Ivoire,1125.0
+1054.0,Chiangrai,Thailand,1125.0
+1052.0,Huachipato,Chile,1125.0
+1049.0,Boston River,Uruguay,1125.0
+1053.0,Dacia Buiucani,Moldova,1125.0
+1050.0,Shimizu S-Pulse,Japan,1125.0
+1058.0,Ceramica Cleopatra,Egypt,1124.0
+1056.0,Yelimay Semey,Kazakhstan,1124.0
+1055.0,FK RabotniÄki,North Macedonia,1124.0
+1057.0,FK Khujand,Tajikistan,1124.0
+1061.0,Aluminij,Slovenia,1123.0
+1062.0,Shonan Bellmare,Japan,1123.0
+1060.0,Persija Jakarta,Indonesia,1123.0
+1059.0,Highlanders,Zimbabwe,1123.0
+1064.0,Persebaya,Indonesia,1122.0
+1066.0,Maccabi Bnei Raina,Israel,1122.0
+1063.0,Sabah,Malaysia,1122.0
+1067.0,Montego Bay,Jamaica,1122.0
+1077.0,Adelaide United,Australia,1121.0
+1069.0,Nacional Funchal,Portugal,1121.0
+1073.0,Chadormalu,Iran,1121.0
+1071.0,PFK Turan Tovuz,Azerbaijan,1121.0
+1068.0,Al Najaf,Iraq,1121.0
+1072.0,Marumo Gallants,South Africa,1121.0
+1076.0,Dewa United,Indonesia,1121.0
+1074.0,DC United,United States,1121.0
+1075.0,Al Ramtha,Jordan,1121.0
+1070.0,FK Mornar Bar,Montenegro,1121.0
+1085.0,SV Transvaal,Surinam,1120.0
+1079.0,Arsenal Dzerzhinsk,Belarus,1120.0
+1082.0,FAS,El Salvador,1120.0
+1083.0,Ironi Tiberias,Israel,1120.0
+1084.0,Brera Strumica,North Macedonia,1120.0
+1080.0,Erbil,Iraq,1120.0
+1081.0,CA San MartÃ­n de San Juan,Argentina,1120.0
+1078.0,Samartex,Ghana,1120.0
+1086.0,USFA,Burkina Faso,1119.0
+1088.0,NK DomÅ¾ale,Slovenia,1118.0
+1093.0,Sando,Trinidad And Tobago,1118.0
+1096.0,San Carlos,Costa Rica,1118.0
+1089.0,AS Kigali,Rwanda,1118.0
+1095.0,Renaissance Zemamra,Morocco,1118.0
+1090.0,Vejle,Denmark,1118.0
+1094.0,CAPS Utd,Zimbabwe,1118.0
+1091.0,Durban City,South Africa,1118.0
+1092.0,Nsingizini Hotspurs,Swaziland,1118.0
+1097.0,Shooting Stars,Nigeria,1118.0
+1087.0,Douanes Niamey,Niger,1118.0
+1099.0,Agadir,Morocco,1117.0
+1100.0,Malacateco,Guatemala,1117.0
+1098.0,Danubio,Uruguay,1117.0
+1103.0,Al Salmiya,Kuwait,1117.0
+1104.0,OFK Beograd,Serbia,1117.0
+1101.0,Rukinzo FC,Burundi,1117.0
+1102.0,Petrovac,Montenegro,1117.0
+1106.0,IMT Novi Beograd,Serbia,1116.0
+1105.0,Abia Warriors,Nigeria,1116.0
+1108.0,El Bayadh,Algeria,1116.0
+1109.0,Al Wahda,Syria,1116.0
+1107.0,Moca,Dominican Republic,1116.0
+1112.0,Yunnan Yukun,China Pr,1115.0
+1113.0,CA Banfield,Argentina,1115.0
+1110.0,TPS Turku,Finland,1115.0
+1111.0,GFK TikveÅ¡ Kavadarci,North Macedonia,1115.0
+1115.0,Puebla FC,Mexico,1115.0
+1114.0,Malavan,Iran,1115.0
+1116.0,Fasil Kenema,Ethiopia,1115.0
+1118.0,Orbit College,South Africa,1115.0
+1119.0,Golden Lion,Martinique,1115.0
+1117.0,Bahir Dar Kenema,Ethiopia,1115.0
+1123.0,Ben Guerdane,Tunisia,1114.0
+1124.0,Haka Valkeakoski,Finland,1114.0
+1126.0,Fram ReykjavÃ­k,Iceland,1114.0
+1120.0,Bissen,Luxembourg,1114.0
+1122.0,Wuhan Three Towns,China Pr,1114.0
+1127.0,Paro,Bhutan,1114.0
+1125.0,Primorje,Slovenia,1114.0
+1121.0,Kabuscorp,Angola,1114.0
+1130.0,Colombe,Cameroon,1113.0
+1135.0,IFK Mariehamn,Finland,1113.0
+1136.0,Al-Shabab,Oman,1113.0
+1128.0,2 de Mayo,Paraguay,1113.0
+1129.0,Heegan,Somalia,1113.0
+1131.0,Prachuap,Thailand,1113.0
+1133.0,Bali United,Indonesia,1113.0
+1134.0,Wathbah,Syria,1113.0
+1134.0,Homs Al Fidaa,Syria,1113.0
+1132.0,Richards Bay,South Africa,1113.0
+1137.0,Hapoel Petach Tikwa,Israel,1112.0
+1138.0,Sloga Doboj,Bosnia Herzegovina,1112.0
+1138.0,Sloga Meridian,Bosnia Herzegovina,1112.0
+1139.0,Mes Rafsanjan,Iran,1112.0
+1143.0,Panetolikos,Greece,1111.0
+1146.0,Septemvri Sofia,Bulgaria,1111.0
+1145.0,FK Mladost LuÄani,Serbia,1111.0
+1142.0,Sua Flamingoes,Botswana,1111.0
+1141.0,Linare,Lesotho,1111.0
+1144.0,SO Armee,Cote D Ivoire,1111.0
+1140.0,Spartak Varna,Bulgaria,1111.0
+1150.0,Macarthur FC,Australia,1110.0
+1151.0,Kazma SC,Kuwait,1110.0
+1149.0,Omonia Aradippou,Cyprus,1110.0
+1148.0,Green Eagles,Zambia,1110.0
+1152.0,Metlaoui,Tunisia,1110.0
+1153.0,El Nacional,Ecuador,1110.0
+1147.0,NEC FC,Uganda,1110.0
+1161.0,Kheybar Khorramabad,Iran,1109.0
+1159.0,Sonabel Ouagadougou,Burkina Faso,1109.0
+1154.0,Green Buffaloes,Zambia,1109.0
+1158.0,Bechem United,Ghana,1109.0
+1157.0,Chonburi,Thailand,1109.0
+1160.0,Cerro Largo,Uruguay,1109.0
+1155.0,Dhofar,Oman,1109.0
+1156.0,Casa,Senegal,1109.0
+1164.0,OKMK,Uzbekistan,1108.0
+1166.0,Sport Recife,Brazil,1108.0
+1163.0,QuerÃ©taro FC,Mexico,1108.0
+1165.0,Western Sydney Wanderers,Australia,1108.0
+1162.0,Botev Vratsa,Bulgaria,1108.0
+1167.0,Auckland FC,Australia,1107.0
+1169.0,Enppi,Egypt,1107.0
+1170.0,SS Folgore/Falciano,San Marino,1107.0
+1172.0,Al-Hidd,Bahrain,1107.0
+1171.0,Kudrivka,Ukraine,1107.0
+1168.0,Buffles du Borgou,Benin,1107.0
+1173.0,Tanger,Morocco,1107.0
+1179.0,Pasto,Colombia,1106.0
+1176.0,National Bank Egypt,Egypt,1106.0
+1180.0,Gagra,Georgia,1106.0
+1177.0,CD O'Higgins,Chile,1106.0
+1181.0,Kocaelispor,Turkey,1106.0
+1174.0,FK LiepÄja,Latvia,1106.0
+1178.0,Bashkimi,North Macedonia,1106.0
+1175.0,Bamenda,Cameroon,1106.0
+1182.0,Aduana,Ghana,1105.0
+1184.0,Saint Louis,Seychelles,1105.0
+1183.0,Blue Eagles,Malawi,1105.0
+1185.0,Kallon,Sierra Leone,1105.0
+1186.0,Shams Azar Qazvin,Iran,1104.0
+1187.0,Al Nasr,United Arab Emirates,1104.0
+1192.0,SS Cosmos,San Marino,1104.0
+1191.0,Metapan,El Salvador,1104.0
+1188.0,Flint,Wales,1104.0
+1189.0,Al Kahraba,Iraq,1104.0
+1190.0,Cusco,Peru,1104.0
+1197.0,Canon Yaounde,Cameroon,1103.0
+1193.0,CA Sarmiento JunÃ­n,Argentina,1103.0
+1195.0,East End Lions,Sierra Leone,1103.0
+1196.0,MFK Skalica,Slovakia,1103.0
+1194.0,Mosta FC,Malta,1103.0
+1199.0,KS Bylis Ballsh,Albania,1102.0
+1200.0,Magesi,South Africa,1102.0
+1198.0,Dadje,Benin,1102.0
+1201.0,Kiyovu,Rwanda,1102.0
+1202.0,Kuching City FC,Malaysia,1101.0
+1203.0,Hantharwady Utd,Myanmar,1101.0
+1207.0,Bakaridjan,Mali,1101.0
+1205.0,Desportivo Huila,Angola,1101.0
+1204.0,Kuala Lumpur City,Malaysia,1101.0
+1206.0,Sporting San Jose,Costa Rica,1101.0
+1206.0,Sporting FC,Costa Rica,1101.0
+1208.0,Qingdao West Coast,China Pr,1100.0
+1210.0,Milo FC,Guinea,1100.0
+1212.0,Dcheira,Morocco,1100.0
+1209.0,Ben Aknoun,Algeria,1100.0
+1211.0,Horseed,Somalia,1100.0
+1216.0,Sporting Kansas City,United States,1099.0
+1214.0,Zanaco,Zambia,1099.0
+1213.0,Changchun Yatai,China Pr,1099.0
+1215.0,Bryne FK,Norway,1099.0
+1219.0,Zarzis,Tunisia,1098.0
+1222.0,Union Titus Petange,Luxembourg,1098.0
+1223.0,Chippa United,South Africa,1098.0
+1221.0,San Diego FC,United States,1098.0
+1218.0,KF Llapi,Kosovo,1098.0
+1224.0,Guastatoya,Guatemala,1098.0
+1220.0,Briton Ferry,Wales,1098.0
+1229.0,AE Larisa,Greece,1097.0
+1226.0,Aurora,Bolivia,1097.0
+1231.0,Araz,Azerbaijan,1097.0
+1225.0,Ãsters IF,Sweden,1097.0
+1230.0,KCB,Kenya,1097.0
+1227.0,Katsina Utd,Nigeria,1097.0
+1228.0,Kaloum Star,Guinea,1097.0
+1232.0,Eastern AA,Hong Kong,1097.0
+1237.0,Herentals,Zimbabwe,1096.0
+1238.0,Peykan,Iran,1096.0
+1235.0,Naft Missan,Iraq,1096.0
+1234.0,Glenavon FC,Northern Ireland,1096.0
+1240.0,Asswehly,Libya,1096.0
+1236.0,Al Fateh,Saudi Arabia,1096.0
+1233.0,Nasarawa,Nigeria,1096.0
+1239.0,,,1096.0
+1241.0,Pikine,Senegal,1095.0
+1248.0,Puerto Cabello,Venezuela,1095.0
+1242.0,Nations FC,Ghana,1095.0
+1245.0,Majestic,Burkina Faso,1095.0
+1249.0,Obolon,Ukraine,1095.0
+1247.0,Renaissance,Chad,1095.0
+1243.0,Krasava,Cyprus,1095.0
+1246.0,Al-Karma,Iraq,1095.0
+1244.0,Ferroviario Maputo,Mozambique,1095.0
+1250.0,Warri Wolves,Nigeria,1094.0
+1252.0,Instituto,Argentina,1094.0
+1251.0,Ferroviario Nampula,Mozambique,1094.0
+1253.0,A. Italiano,Chile,1094.0
+1255.0,Toronto FC,United States,1094.0
+1260.0,Paradise,Grenada,1093.0
+1256.0,Ethiopia Bunna,Ethiopia,1093.0
+1258.0,FC Volendam,Netherlands,1093.0
+1259.0,Young Elephant,Laos,1093.0
+1262.0,Stade Renard,Cameroon,1093.0
+1261.0,Kazincbarcika,Hungary,1093.0
+1263.0,Bayelsa United,Nigeria,1093.0
+1257.0,Montevideo City,Uruguay,1093.0
+1264.0,Municipal Limeno,El Salvador,1092.0
+1268.0,CA Aldosivi,Argentina,1092.0
+1267.0,Delfin,Ecuador,1092.0
+1265.0,Bunyodkor,Uzbekistan,1092.0
+1266.0,Smorgon,Belarus,1092.0
+1269.0,Arsimi,North Macedonia,1091.0
+1270.0,Deportes Iquique,Chile,1091.0
+1272.0,Boeung Ket,Cambodia,1091.0
+1271.0,Al Karkh,Iraq,1091.0
+1277.0,Flamurtari Vlora,Albania,1090.0
+1278.0,Everton,Chile,1090.0
+1279.0,Sportivo Trinidense,Paraguay,1090.0
+1275.0,Dynamo Abomey,Benin,1090.0
+1273.0,Volos,Greece,1090.0
+1276.0,Ethiopia Nigd Bank,Ethiopia,1090.0
+1274.0,Cercle De Joachim,Mauritius,1090.0
+1282.0,Manila Digger,Philippines,1089.0
+1288.0,Vora,Albania,1089.0
+1286.0,C. Rangers,Northern Ireland,1089.0
+1284.0,Port Of Spain,Trinidad And Tobago,1089.0
+1281.0,Al Fayha,Saudi Arabia,1089.0
+1280.0,Mukura Victory Sports,Rwanda,1089.0
+1290.0,Chicago Fire,United States,1089.0
+1289.0,Llanelli,Wales,1089.0
+1287.0,Lightstars,Seychelles,1089.0
+1285.0,Dalian Yingbo,China Pr,1089.0
+1292.0,Makedonija Skopje,North Macedonia,1088.0
+1296.0,Ol. Nicosia,Cyprus,1088.0
+1293.0,ASPAC,Benin,1088.0
+1297.0,Kaya,Philippines,1088.0
+1295.0,Nkwazi,Zambia,1088.0
+1291.0,Uthai Thani,Thailand,1088.0
+1294.0,Simba Bhora,Zimbabwe,1088.0
+1300.0,Cobresal,Chile,1087.0
+1298.0,Mbabane Highlanders,Swaziland,1087.0
+1302.0,General Caballero JLM,Paraguay,1086.0
+1301.0,Olympic Star,Burundi,1086.0
+1304.0,Recoleta,Paraguay,1086.0
+1305.0,Rouisset,Algeria,1086.0
+1306.0,Samaritaine,Martinique,1086.0
+1303.0,Racing d'Abidjan,Cote D Ivoire,1086.0
+1311.0,Cebu FC,Philippines,1085.0
+1309.0,Lifofane,Lesotho,1085.0
+1310.0,Achnas,Cyprus,1085.0
+1308.0,Damissa,Benin,1085.0
+1307.0,El Gaish,Egypt,1085.0
+1316.0,Wilstermann,Bolivia,1084.0
+1315.0,Colwyn Bay FC,Wales,1084.0
+1313.0,Lamphun Warrior,Thailand,1084.0
+1318.0,Tauro,Panama,1084.0
+1317.0,Caracas,Venezuela,1084.0
+1314.0,Vukovar 1991,Croatia,1084.0
+1325.0,COD Meknes,Morocco,1083.0
+1323.0,Santos Laguna,Mexico,1083.0
+1320.0,Dep. ConcepciÃ³n,Chile,1083.0
+1321.0,Triangle,Zimbabwe,1083.0
+1322.0,Balestier Khalsa,Singapore,1083.0
+1324.0,Racing Club Aruba,Aruba,1083.0
+1319.0,Heart Of Lions,Ghana,1083.0
+1329.0,Cienciano,Peru,1082.0
+1327.0,Suva,Fiji,1082.0
+1330.0,Olympic Azzaweya,Libya,1082.0
+1328.0,Limache,Chile,1082.0
+1331.0,Epitsentr,Ukraine,1082.0
+1326.0,Singida Black Stars,Tanzania,1082.0
+1337.0,ASVO,Benin,1081.0
+1336.0,La Equidad,Colombia,1081.0
+1336.0,Inter BogotÃ¡,Colombia,1081.0
+1333.0,Politehnica UTM,Moldova,1081.0
+1338.0,Ayutthaya Utd,Thailand,1081.0
+1340.0,Deren,Mongolia,1081.0
+1335.0,U. Espanola,Chile,1081.0
+1339.0,Dragons,Benin,1081.0
+1332.0,Jezero,Montenegro,1081.0
+1334.0,Onze Createurs,Mali,1081.0
+1342.0,Mekelle 70 Enderta,Ethiopia,1080.0
+1345.0,Puntarenas FC,Costa Rica,1080.0
+1343.0,Neftchi Fargona,Uzbekistan,1080.0
+1341.0,Ameliano,Paraguay,1080.0
+1344.0,NAPSA Stars,Zambia,1080.0
+1349.0,Kwara,Nigeria,1079.0
+1351.0,Dep. Cuenca,Ecuador,1079.0
+1346.0,Hai Phong,Vietnam,1079.0
+1347.0,Neptunas,Lithuania,1079.0
+1350.0,Lautoka,Fiji,1079.0
+1353.0,Ravshan,Tajikistan,1078.0
+1354.0,Nouakchott King's,Mauritania,1078.0
+1352.0,Berekum Chelsea,Ghana,1078.0
+1357.0,Kifisia,Greece,1077.0
+1355.0,Aalesunds FK,Norway,1077.0
+1362.0,Civo Utd,Malawi,1076.0
+1361.0,Atyrau,Kazakhstan,1076.0
+1363.0,PSM Makassar,Indonesia,1076.0
+1359.0,Bucheon,Korea Republic,1076.0
+1360.0,Unisport Bafang,Cameroon,1076.0
+1367.0,Gazelle,Chad,1076.0
+1364.0,FK Banga,Lithuania,1076.0
+1366.0,Racing Montevideo,Uruguay,1076.0
+1365.0,Nublense,Chile,1076.0
+1358.0,Britannia,Aruba,1076.0
+1371.0,Imigresen,Malaysia,1075.0
+1374.0,Portadown,Northern Ireland,1075.0
+1372.0,Hougang,Singapore,1075.0
+1370.0,Sidama Bunna,Ethiopia,1075.0
+1376.0,LPRC Oiler,Liberia,1075.0
+1373.0,Dakar SC,Senegal,1075.0
+1369.0,Sanga Balende,Congo Dr,1075.0
+1375.0,Eschen/Mauren,Liechtenstein,1075.0
+1368.0,Olancho,Honduras,1075.0
+1382.0,Unirea Slobozia,Romania,1074.0
+1380.0,AS Sobemap,Benin,1074.0
+1381.0,Bangladesh Police,Bangladesh,1074.0
+1385.0,Mumbai City,India,1074.0
+1384.0,CSKA Pomir Dushanbe,Tajikistan,1074.0
+1379.0,Bourj FC,Lebanon,1074.0
+1378.0,Fortune,Gambia,1074.0
+1383.0,QÃ¤bÃ¤lÃ¤,Azerbaijan,1074.0
+1386.0,Nairobi United,Kenya,1073.0
+1388.0,Union Touarga,Morocco,1073.0
+1389.0,USFAS Bamako,Mali,1073.0
+1391.0,Esteghlal Khuzestan,Iran,1072.0
+1393.0,Voorwaarts,Surinam,1072.0
+1392.0,Karela,Ghana,1072.0
+1397.0,AS Cotonou,Benin,1072.0
+1395.0,NagaWorld,Cambodia,1072.0
+1396.0,Deportivo Mixco,Guatemala,1072.0
+1394.0,Moyale Barracks,Malawi,1072.0
+1400.0,Metaloglobus Bukarest,Romania,1071.0
+1408.0,Al Sahel,Lebanon,1071.0
+1404.0,Sohar,Oman,1071.0
+1406.0,Tivoli,Jamaica,1071.0
+1403.0,Yacoub El Mansour,Morocco,1071.0
+1409.0,Barracuda,Togo,1071.0
+1410.0,Naftan,Belarus,1071.0
+1405.0,ZED,Egypt,1071.0
+1401.0,Arab Contractors,Egypt,1071.0
+1407.0,Niger,Nigeria,1071.0
+1399.0,Ayema,Benin,1071.0
+1402.0,SumqayÄ±t PFK,Azerbaijan,1071.0
+1415.0,Barau,Nigeria,1070.0
+1412.0,Dobrudzha Dobric,Bulgaria,1070.0
+1416.0,Llaneros,Colombia,1070.0
+1419.0,Mechal,Ethiopia,1070.0
+1417.0,Shirak Gyumri,Armenia,1070.0
+1414.0,Kamuzu Barracks,Malawi,1070.0
+1413.0,Marrakech,Morocco,1070.0
+1413.0,Kawkab Marrakech,Morocco,1070.0
+1418.0,Oman Club,Oman,1070.0
+1411.0,Fortis,Bangladesh,1070.0
+1421.0,Espoir,Benin,1069.0
+1422.0,OTR,Togo,1069.0
+1420.0,Salitas,Burkina Faso,1069.0
+1429.0,JS Omrane,Tunisia,1068.0
+1427.0,Deportivo Achuapa,Guatemala,1068.0
+1426.0,GV San Jose,Bolivia,1068.0
+1431.0,UMF Afturelding,Iceland,1068.0
+1424.0,Hottin,Syria,1068.0
+1432.0,All Saints Utd.,Antigua And Barbuda,1068.0
+1425.0,Hawassa,Ethiopia,1068.0
+1430.0,Mostaganem,Algeria,1068.0
+1423.0,Dziugas Telsiai,Lithuania,1068.0
+1428.0,Police,Trinidad And Tobago,1068.0
+1436.0,Managua F.C.,Nicaragua,1067.0
+1435.0,El Kanemi,Nigeria,1067.0
+1434.0,St Michel Utd,Seychelles,1067.0
+1437.0,Ports Authority,Gambia,1067.0
+1433.0,San Jose Earthquakes,United States,1067.0
+1443.0,Guediawaye,Senegal,1066.0
+1440.0,Korofina,Mali,1066.0
+1439.0,Al Karamah,Syria,1066.0
+1445.0,Naxxar,Malta,1066.0
+1441.0,Shabana,Kenya,1066.0
+1442.0,Cacahuatique,El Salvador,1066.0
+1447.0,Bani Ganse,Benin,1065.0
+1449.0,BDF XI,Botswana,1065.0
+1450.0,Tomayapo,Bolivia,1065.0
+1448.0,Shamakhi,Azerbaijan,1065.0
+1454.0,FC Bhayangkara,Indonesia,1064.0
+1455.0,Tecnico U.,Ecuador,1064.0
+1457.0,RC Saint Joseph,Martinique,1064.0
+1452.0,Presov,Slovakia,1064.0
+1453.0,Cork City,Ireland Republic,1064.0
+1456.0,CI Kamsar,Guinea,1064.0
+1463.0,Shenzhen Xinpengcheng,China Pr,1063.0
+1465.0,El Gounah,Egypt,1063.0
+1460.0,Kaisar,Kazakhstan,1063.0
+1464.0,U. Calera,Chile,1063.0
+1466.0,Thimphu City,Bhutan,1063.0
+1462.0,Notch,Surinam,1063.0
+1458.0,Zoman,Cote D Ivoire,1063.0
+1467.0,Arica,Chile,1063.0
+1459.0,Al-Ahli Manama,Bahrain,1063.0
+1461.0,Chloraka,Cyprus,1063.0
+1472.0,Petrojet,Egypt,1062.0
+1475.0,Alga,Kyrgyzstan,1062.0
+1469.0,Cavalry,Canada,1062.0
+1468.0,Ikorodu City,Nigeria,1062.0
+1476.0,Rudar Prijedor,Bosnia Herzegovina,1062.0
+1477.0,Southern District,Hong Kong,1062.0
+1471.0,Spartak Subotica,Serbia,1062.0
+1470.0,Elman,Somalia,1062.0
+1474.0,Stallion,Philippines,1062.0
+1478.0,Alianza,Panama,1062.0
+1483.0,Vision,Ghana,1061.0
+1480.0,AD Tarma,Peru,1061.0
+1482.0,Imisli FK,Azerbaijan,1061.0
+1481.0,CD Antofagasta,Chile,1061.0
+1486.0,Yadanarbon,Myanmar,1060.0
+1492.0,FK Kyzylzar,Kazakhstan,1060.0
+1487.0,Foutoua,Syria,1060.0
+1485.0,Phu Dong Ninh Binh,Vietnam,1060.0
+1491.0,Chemal,Mauritania,1060.0
+1484.0,ÃB Vestmannaeyjar,Iceland,1060.0
+1490.0,Stella Adjame,Cote D Ivoire,1060.0
+1489.0,Fassell,Liberia,1060.0
+1488.0,SC Poltava,Ukraine,1060.0
+1493.0,Black Man Warrior,Liberia,1060.0
+1495.0,Al Minaa,Iraq,1059.0
+1497.0,Olympique Beja,Tunisia,1059.0
+1494.0,CD Lunda Sul,Angola,1059.0
+1507.0,Ba,Fiji,1058.0
+1503.0,Ezra,Laos,1058.0
+1502.0,Sp. Luqueno,Paraguay,1058.0
+1500.0,Qingdao Hainiu,China Pr,1058.0
+1508.0,Hang Yuen F.C.,Chinese Taipei,1058.0
+1506.0,FC Belshina Bobruisk,Belarus,1058.0
+1498.0,Livingston,Scotland,1058.0
+1501.0,MUZA,Zambia,1058.0
+1504.0,Bhantal,Sierra Leone,1058.0
+1499.0,Pharco,Egypt,1058.0
+1505.0,Wikki Tourist,Nigeria,1058.0
+1510.0,One Taguig,Philippines,1057.0
+1509.0,Punjab,India,1057.0
+1511.0,Yokohama FC,Japan,1057.0
+1514.0,Al Ahli Doha,Qatar,1057.0
+1513.0,Gomido,Togo,1057.0
+1512.0,Mighty Blackpool,Sierra Leone,1057.0
+1515.0,Wellington Phoenix,Australia,1056.0
+1517.0,Scottland,Zimbabwe,1056.0
+1516.0,Anse Reunion,Seychelles,1056.0
+1520.0,Ajman,United Arab Emirates,1055.0
+1519.0,Monagas,Venezuela,1055.0
+1521.0,Neom SC,Saudi Arabia,1055.0
+1525.0,Forge,Canada,1054.0
+1522.0,Malut United,Indonesia,1054.0
+1523.0,Ararat Jerewan,Armenia,1054.0
+1524.0,Meizhou Hakka,China Pr,1054.0
+1529.0,BKMA,Armenia,1053.0
+1527.0,Ulytau,Kazakhstan,1053.0
+1526.0,Labasa,Fiji,1053.0
+1528.0,Petite Riviere,Mauritius,1053.0
+1532.0,Radnik Surdulica,Serbia,1052.0
+1531.0,Al Jazeera Amman,Jordan,1052.0
+1533.0,Metropolitanos,Venezuela,1052.0
+1535.0,ENH Vilankulo,Mozambique,1052.0
+1534.0,ZPC Kariba,Zimbabwe,1052.0
+1530.0,Kadiogo,Burkina Faso,1052.0
+1540.0,Al Kholood,Saudi Arabia,1051.0
+1537.0,Universidad Central,Venezuela,1051.0
+1538.0,Melaka FC,Malaysia,1051.0
+1539.0,Arema,Indonesia,1051.0
+1541.0,Bangor FC,Northern Ireland,1051.0
+1536.0,Damac,Saudi Arabia,1051.0
+1546.0,FC Balzers,Liechtenstein,1050.0
+1547.0,TelOne,Zimbabwe,1050.0
+1550.0,Zabbar,Malta,1050.0
+1549.0,Rangers,Chile,1050.0
+1543.0,Bars,Kyrgyzstan,1050.0
+1551.0,Vinotinto,Ecuador,1050.0
+1548.0,Paynesville,Liberia,1050.0
+1545.0,Taipower FC,Chinese Taipei,1050.0
+1555.0,Kariobangi Sharks,Kenya,1049.0
+1552.0,Kun Khalifa,Nigeria,1049.0
+1556.0,Sukhothai,Thailand,1049.0
+1557.0,Holy Stars,Ghana,1049.0
+1554.0,AJEL,Senegal,1049.0
+1553.0,FK Shkupi,North Macedonia,1049.0
+1558.0,AS Vacoas,Mauritius,1049.0
+1562.0,FK Pelister Bitola,North Macedonia,1048.0
+1560.0,Cobreloa,Chile,1048.0
+1561.0,Cerro CA,Uruguay,1048.0
+1565.0,Arabe Unido,Panama,1047.0
+1566.0,Sitra,Bahrain,1047.0
+1563.0,Thanh Hoa,Vietnam,1047.0
+1564.0,Gbohloe-Su,Togo,1047.0
+1567.0,Madura United,Indonesia,1046.0
+1571.0,SA Bulo Bulo,Bolivia,1046.0
+1572.0,Racing United,Jamaica,1046.0
+1568.0,US Goree,Senegal,1046.0
+1569.0,Malkia,Bahrain,1046.0
+1570.0,Cavaliers,Benin,1046.0
+1573.0,Dynamo Douala,Cameroon,1046.0
+1576.0,Ayeyawady,Myanmar,1045.0
+1577.0,ASFA Yennega,Burkina Faso,1045.0
+1579.0,Al-Wakra,Qatar,1045.0
+1574.0,Aurora F.C.,Guatemala,1045.0
+1578.0,Genesis,Honduras,1045.0
+1575.0,Foot Elite,Mali,1045.0
+1583.0,Al Gharraf,Iraq,1044.0
+1582.0,Unisport,Togo,1044.0
+1581.0,Brikama U.,Gambia,1044.0
+1580.0,Blooming,Bolivia,1044.0
+1584.0,Don Bosco,Congo Dr,1044.0
+1585.0,MAFCO,Malawi,1043.0
+1587.0,Fortuna Mfou,Cameroon,1042.0
+1588.0,Jableh,Syria,1042.0
+1589.0,Agboville,Cote D Ivoire,1042.0
+1586.0,Liberia,Costa Rica,1042.0
+1595.0,Newcastle Jets,Australia,1041.0
+1593.0,Kansanshi,Zambia,1041.0
+1596.0,Marsa,Tunisia,1041.0
+1590.0,Linguere,Senegal,1041.0
+1594.0,Atl. Tembetary,Paraguay,1041.0
+1591.0,Kanchanaburi,Thailand,1041.0
+1592.0,Aali Club,Bahrain,1041.0
+1601.0,Wakriya,Guinea,1040.0
+1603.0,Hadiya Hossana,Ethiopia,1040.0
+1602.0,Hong Linh Ha Tinh,Vietnam,1040.0
+1604.0,FK Auda,Latvia,1040.0
+1599.0,Zamora,Venezuela,1040.0
+1600.0,Taichung Futuro FC,Chinese Taipei,1040.0
+1598.0,Sogdiana,Uzbekistan,1040.0
+1597.0,FC Gandzasar,Armenia,1040.0
+1608.0,SOL,Cote D Ivoire,1039.0
+1609.0,Inter F.A,El Salvador,1039.0
+1610.0,Swedru All Blacks,Ghana,1039.0
+1612.0,Ismaily,Egypt,1039.0
+1606.0,Oriente Petrolero,Bolivia,1039.0
+1607.0,Dagon,Myanmar,1039.0
+1605.0,ASF Dioulasso,Burkina Faso,1039.0
+1611.0,Tchologo,Cote D Ivoire,1039.0
+1619.0,Gia Lai,Vietnam,1038.0
+1614.0,Ferroviario Nacala,Mozambique,1038.0
+1616.0,Wadi Degla,Egypt,1038.0
+1615.0,Ferroviario Lichinga,Mozambique,1038.0
+1613.0,SNIM,Mauritania,1038.0
+1617.0,Victoria United,Cameroon,1038.0
+1618.0,Al Madina,Libya,1038.0
+1621.0,La Fama,Aruba,1037.0
+1625.0,Adama City,Ethiopia,1037.0
+1622.0,Bruno's Magpies,Gibraltar,1037.0
+1620.0,Kitara,Uganda,1037.0
+1624.0,Mzuzu City,Malawi,1037.0
+1623.0,Olympique Sport,Cote D Ivoire,1037.0
+1626.0,FK Javor,Serbia,1036.0
+1627.0,FK Arsenal Tivat,Montenegro,1036.0
+1628.0,Mouna,Cote D Ivoire,1036.0
+1637.0,FC Triesenberg,Liechtenstein,1035.0
+1635.0,St. John's,Grenada,1035.0
+1629.0,Entente II,Togo,1035.0
+1636.0,Baghdad,Iraq,1035.0
+1631.0,Brisbane Roar,Australia,1035.0
+1630.0,EB/Streymur,Faroe Islands,1035.0
+1634.0,Deportivo Nacional,Aruba,1035.0
+1633.0,St. Georges Colts,Bermuda,1035.0
+1632.0,Fajr Sepasi,Iran,1035.0
+1638.0,Sporting Cascades,Burkina Faso,1035.0
+1639.0,Wally Daan,Senegal,1034.0
+1644.0,Song Lam Nghe An,Vietnam,1034.0
+1641.0,Kolkheti 1913,Georgia,1034.0
+1642.0,Nakhon Ratchasima FC,Thailand,1034.0
+1640.0,Soliman,Tunisia,1034.0
+1643.0,Guabira,Bolivia,1034.0
+1648.0,MWOS,Zimbabwe,1033.0
+1646.0,Mufulira,Zambia,1033.0
+1649.0,Hawks,Gambia,1033.0
+1645.0,Panthere,Cameroon,1033.0
+1650.0,Wanderers,Uruguay,1033.0
+1647.0,Sao Salvador,Angola,1033.0
+1651.0,Bobo-Dioulasso,Burkina Faso,1033.0
+1652.0,Victoria,Honduras,1032.0
+1653.0,Zeledon,Costa Rica,1031.0
+1656.0,Blessing,Congo Dr,1031.0
+1658.0,San Juan FC,Bolivia,1031.0
+1654.0,Express,Uganda,1031.0
+1657.0,Fauve Azur Elite,Cameroon,1031.0
+1655.0,Victoria Rosport,Luxembourg,1031.0
+1661.0,Grau,Peru,1030.0
+1660.0,Hohoe United,Ghana,1030.0
+1662.0,FC Ordino,Andorra,1030.0
+1659.0,Pompiers,Mauritania,1030.0
+1663.0,Heaven Eleven,Liberia,1030.0
+1669.0,Universidad O&M,Dominican Republic,1029.0
+1666.0,Dep. Cali,Colombia,1029.0
+1670.0,Ulinzi Stars,Kenya,1029.0
+1671.0,Tafic FC,Botswana,1029.0
+1665.0,GreenFuel,Zimbabwe,1029.0
+1668.0,Vestri,Iceland,1029.0
+1672.0,Panserraikos,Greece,1029.0
+1664.0,Penya Encarnada d'Andorra,Andorra,1029.0
+1667.0,Hodio,Benin,1029.0
+1673.0,Pas de la Casa,Andorra,1028.0
+1674.0,Vakhsh,Tajikistan,1028.0
+1675.0,Al-Qassim,Iraq,1027.0
+1677.0,Aigle Royal,Cameroon,1027.0
+1684.0,Old Edwardians,Sierra Leone,1027.0
+1678.0,FK Napredak,Serbia,1027.0
+1682.0,Khangarid,Mongolia,1027.0
+1681.0,Al-Najma,Bahrain,1027.0
+1683.0,Nchanga Rangers,Zambia,1027.0
+1680.0,Academica,Angola,1027.0
+1676.0,Creck Sporting,Malawi,1027.0
+1679.0,Sofapaka,Kenya,1027.0
+1686.0,Progreso,Uruguay,1026.0
+1689.0,Mictlan,Guatemala,1026.0
+1687.0,Zhetysu,Kazakhstan,1026.0
+1685.0,Ferizaj,Kosovo,1026.0
+1688.0,Ballymena United,Northern Ireland,1026.0
+1691.0,Abu Salim,Libya,1026.0
+1697.0,Tambo,Togo,1025.0
+1696.0,Ho Chi Minh,Vietnam,1025.0
+1695.0,Musanze,Rwanda,1025.0
+1693.0,Persik Kediri,Indonesia,1025.0
+1694.0,Jwayya,Lebanon,1025.0
+1692.0,Namungo,Tanzania,1025.0
+1698.0,Muranga,Kenya,1025.0
+1699.0,Young Apostles,Ghana,1024.0
+1701.0,Steve Biko,Gambia,1024.0
+1700.0,Central Coast Mariners,Australia,1024.0
+1702.0,Atl. Ottawa,Canada,1024.0
+1708.0,Jeunesse Canach,Luxembourg,1023.0
+1706.0,Prison Leopards,Zambia,1023.0
+1707.0,Trois Bassins,Reunion,1023.0
+1703.0,Al Musel,Iraq,1023.0
+1704.0,Dunbeholden,Jamaica,1023.0
+1705.0,Marquense,Guatemala,1023.0
+1709.0,Qatar SC,Qatar,1022.0
+1710.0,Bray,Ireland Republic,1022.0
+1720.0,Nico United,Botswana,1021.0
+1716.0,Sonacos,Senegal,1021.0
+1713.0,Guadalupe,Costa Rica,1021.0
+1718.0,Al Ittihad Misurata,Libya,1021.0
+1712.0,Manta,Ecuador,1021.0
+1722.0,Eskhata,Tajikistan,1021.0
+1714.0,Binh Duong,Vietnam,1021.0
+1719.0,Dynamic Togol.,Togo,1021.0
+1721.0,Wusum Stars,Sierra Leone,1021.0
+1723.0,Bengaluru FC,India,1021.0
+1717.0,JKT Tanzania,Tanzania,1021.0
+1715.0,ISCA,Cote D Ivoire,1021.0
+1724.0,Davao Aguilas,Philippines,1020.0
+1727.0,Al Taawun,Libya,1020.0
+1725.0,US Bougouni,Mali,1020.0
+1726.0,Maroons,Uganda,1020.0
+1728.0,Welayta Dicha,Ethiopia,1019.0
+1730.0,Yadah,Zimbabwe,1019.0
+1732.0,RTC,Bhutan,1019.0
+1729.0,Khaleej Sirte,Libya,1019.0
+1731.0,Kahrabaa Ismailia,Egypt,1019.0
+1734.0,Sangaredi,Guinea,1018.0
+1735.0,Mutondo Stars,Zambia,1018.0
+1733.0,Negeri Sembilan,Malaysia,1018.0
+1737.0,Transport United,Bhutan,1017.0
+1739.0,Rayong FC,Thailand,1017.0
+1742.0,Baia de Pemba,Mozambique,1017.0
+1740.0,Al Salt,Jordan,1017.0
+1736.0,Etoile Filante,Burkina Faso,1017.0
+1738.0,Ouakam,Senegal,1017.0
+1741.0,Libolo,Angola,1017.0
+1747.0,Hercules,El Salvador,1016.0
+1746.0,Semassi,Togo,1016.0
+1743.0,Diamond Stars,Sierra Leone,1016.0
+1750.0,Hostert,Luxembourg,1016.0
+1744.0,Paralimni,Cyprus,1016.0
+1749.0,Morupule,Botswana,1016.0
+1745.0,B68 Toftir,Faroe Islands,1016.0
+1756.0,Kokand 1912,Uzbekistan,1015.0
+1755.0,Arba Menche,Ethiopia,1015.0
+1753.0,Police XI,Botswana,1015.0
+1758.0,La Cure Waves,Mauritius,1015.0
+1760.0,07 Vestur Sorvagur,Faroe Islands,1015.0
+1752.0,Al Khaleej,Saudi Arabia,1015.0
+1759.0,Sahel,Niger,1015.0
+1754.0,Team Rhino,Gambia,1015.0
+1751.0,Sparta Selemet,Moldova,1015.0
+1766.0,Atlantico,Dominican Republic,1014.0
+1762.0,UPNFM,Honduras,1014.0
+1764.0,FK Kapaz,Azerbaijan,1014.0
+1763.0,Al Taliya,Syria,1014.0
+1761.0,Al Riyadh,Saudi Arabia,1014.0
+1765.0,Aigles du Congo,Congo Dr,1014.0
+1768.0,Diarra,Mali,1013.0
+1767.0,Gaadiidka,Somalia,1013.0
+1773.0,Estudiantes M.,Venezuela,1012.0
+1770.0,Dauphins Noirs,Congo Dr,1012.0
+1772.0,Bougouba,Mali,1012.0
+1771.0,Hurricanes,Grenada,1012.0
+1769.0,Star Sport Academy,Sierra Leone,1012.0
+1776.0,Nadi,Fiji,1011.0
+1774.0,Persita,Indonesia,1011.0
+1775.0,Al Okhdood,Saudi Arabia,1011.0
+1777.0,Krake,Benin,1010.0
+1783.0,AS Camberene,Senegal,1010.0
+1782.0,Bani Yas,United Arab Emirates,1010.0
+1778.0,Zacatecoluca,El Salvador,1010.0
+1779.0,Negele Arsi Ketema,Ethiopia,1010.0
+1780.0,Dutch Lions,Gambia,1010.0
+1781.0,Bouake,Cote D Ivoire,1010.0
+1784.0,CotonTchad,Chad,1010.0
+1789.0,FC Triesen,Liechtenstein,1009.0
+1787.0,Aigle Moungo,Cameroon,1009.0
+1786.0,Al Khaboora,Oman,1009.0
+1788.0,Saint-Louisienne,Reunion,1009.0
+1792.0,Real Oruro,Bolivia,1008.0
+1790.0,Karonga United,Malawi,1008.0
+1791.0,Vitesse Arnheim,Burkina Faso,1008.0
+1794.0,Neftchi Kochkor-Ata,Kyrgyzstan,1008.0
+1793.0,Shamal,Qatar,1008.0
+1795.0,Dainava Alytus,Lithuania,1007.0
+1796.0,Moneni Pirates,Swaziland,1007.0
+1802.0,Choloma,Honduras,1006.0
+1799.0,Al Bataeh,United Arab Emirates,1006.0
+1798.0,FC Ruggell,Liechtenstein,1006.0
+1797.0,La Serena,Chile,1006.0
+1800.0,FC Schaan,Liechtenstein,1006.0
+1801.0,U. Magdalena,Colombia,1006.0
+1805.0,Mbour,Senegal,1005.0
+1804.0,Hart Academy,Gambia,1005.0
+1807.0,Binah,Togo,1005.0
+1803.0,Deportivo Garcilaso,Peru,1005.0
+1812.0,Bugesera,Rwanda,1004.0
+1810.0,Mara Sugar,Kenya,1004.0
+1808.0,Al-Samail,Oman,1004.0
+1811.0,Dominicaine,Reunion,1004.0
+1809.0,Bikita Minerals,Zimbabwe,1004.0
+1816.0,KÃ¤erjÃ©ng,Luxembourg,1003.0
+1818.0,Al-Mabarrah,Lebanon,1003.0
+1819.0,Ispe FC,Myanmar,1003.0
+1815.0,Korhogo,Cote D Ivoire,1003.0
+1813.0,FK Regar-TadAZ,Tajikistan,1003.0
+1825.0,Deportivo Walter Ferretti,Nicaragua,1002.0
+1822.0,Eastern District,Hong Kong,1002.0
+1821.0,Universitario de Vinto,Bolivia,1002.0
+1824.0,Libertas,San Marino,1002.0
+1820.0,PVF-CAND,Vietnam,1002.0
+1823.0,Deportivo Universitario,Panama,1002.0
+1826.0,Huancayo,Peru,1002.0
+1829.0,Dedza Dynamos,Malawi,1001.0
+1832.0,Gendrim,Mauritania,1001.0
+1831.0,San Francisco,Panama,1001.0
+1828.0,AS Gabes,Tunisia,1001.0
+1833.0,Bai Bureh Warriors,Sierra Leone,1001.0
+1830.0,Salcedo,Dominican Republic,1001.0
+1827.0,JS Pobe,Benin,1001.0
+1834.0,Al-Fahaheel,Kuwait,1000.0
+1836.0,Alianza Atl.,Peru,1000.0
+1840.0,PWD Sports Club,Bangladesh,1000.0
+1835.0,Bahla,Oman,1000.0
+1838.0,Goa,India,1000.0
+1837.0,CopiapÃ³,Chile,1000.0
+1847.0,Bukavu,Congo Dr,999.0
+1841.0,Trans Narva,Estonia,999.0
+1842.0,St. Louis,Reunion,999.0
+1844.0,Academia del Balompie,Bolivia,999.0
+1848.0,Kamboi Eagles,Sierra Leone,999.0
+1845.0,SLIFA,Sierra Leone,999.0
+1843.0,Fiorentino,San Marino,999.0
+1846.0,Nzeidane,Mauritania,999.0
+1857.0,Mladost DG,Montenegro,998.0
+1858.0,Wilberforce Strikers,Sierra Leone,998.0
+1850.0,Nacala,Mozambique,998.0
+1856.0,BST Galaxy,Gambia,998.0
+1854.0,Vega Real,Dominican Republic,998.0
+1855.0,AC Rangers,Congo Dr,998.0
+1849.0,Greater Tomorrow,Gambia,998.0
+1851.0,Nouakchott Academy,Mauritania,998.0
+1853.0,Shire Endaselassie,Ethiopia,998.0
+1852.0,Dire Dawa,Ethiopia,998.0
+1861.0,Ashanti GB,Guinea,997.0
+1862.0,Coastal Union,Tanzania,997.0
+1860.0,S. Wanderers,Chile,997.0
+1859.0,Angkor Tiger,Cambodia,997.0
+1863.0,Plaza Colonia,Uruguay,996.0
+1864.0,Welwalo Adigrat,Ethiopia,996.0
+1866.0,Bokelj,Montenegro,996.0
+1867.0,Posta Rangers,Kenya,996.0
+1865.0,Al Sadaqa,Libya,996.0
+1870.0,Da Nang,Vietnam,995.0
+1871.0,Ittihad Kalba,United Arab Emirates,995.0
+1873.0,Konkola,Zambia,995.0
+1872.0,Persis Solo,Indonesia,995.0
+1869.0,Groupe Bazano,Congo Dr,995.0
+1874.0,Luanda City,Angola,995.0
+1868.0,TMT,Gambia,995.0
+1876.0,Pamba,Tanzania,994.0
+1875.0,Ozgon,Kyrgyzstan,994.0
+1882.0,Portuguesa,Venezuela,993.0
+1877.0,Fakirerpool YMC,Bangladesh,993.0
+1878.0,Entebbe UPPC,Uganda,993.0
+1879.0,Rayo Zuliano,Venezuela,993.0
+1881.0,PSBS Biak Numfor,Indonesia,993.0
+1880.0,FC Balzers B,Liechtenstein,993.0
+1883.0,Ethiopian Insurance,Ethiopia,992.0
+1886.0,Eschen/Mauren B,Liechtenstein,992.0
+1885.0,Anzoategui FC,Venezuela,992.0
+1887.0,RDF,Burkina Faso,992.0
+1884.0,Dodoma Jiji,Tanzania,992.0
+1889.0,PSIM Yogyakarta,Indonesia,991.0
+1888.0,Military Union,Libya,991.0
+1895.0,Kaedi,Mauritania,991.0
+1890.0,Mahar United,Myanmar,991.0
+1894.0,Wellington Olympic,New Zealand,991.0
+1892.0,Assabah,Libya,991.0
+1891.0,Zamala Ruwaba,Sudan,991.0
+1893.0,Redonda,Angola,991.0
+1899.0,Old Road,Antigua And Barbuda,990.0
+1898.0,Al-Shabbab,Bahrain,990.0
+1897.0,UMECIT,Panama,990.0
+1896.0,Sainte Rose,Reunion,990.0
+1900.0,Mighty Tigers,Malawi,990.0
+1906.0,Gasogi United,Rwanda,989.0
+1911.0,Viimsi JK,Estonia,989.0
+1903.0,Fuerte San Francisco,El Salvador,989.0
+1910.0,AS Inter Star,Burundi,989.0
+1905.0,Matebele,Botswana,989.0
+1907.0,FC Ruggell C,Liechtenstein,989.0
+1901.0,Perth Glory,Australia,989.0
+1902.0,Shabab Al Ordon,Jordan,989.0
+1908.0,Okzhetpes,Kazakhstan,989.0
+1909.0,Termez Surkhon,Uzbekistan,989.0
+1904.0,Mines,Zambia,989.0
+1914.0,Bidco United,Kenya,988.0
+1913.0,Spanish Town Police,Jamaica,988.0
+1912.0,Medina United,Gambia,988.0
+1915.0,KTP Kotka,Finland,988.0
+1918.0,Sheger Ketema,Ethiopia,987.0
+1921.0,Karvan,Azerbaijan,987.0
+1919.0,Discoveries,Liberia,987.0
+1916.0,Al Riyadi Abbasiyah,Lebanon,987.0
+1920.0,Majantja,Lesotho,987.0
+1917.0,Al-Rustaq,Oman,987.0
+1923.0,North District,Hong Kong,986.0
+1924.0,Tanzania Prisons,Tanzania,986.0
+1925.0,Eleven Wonders,Ghana,986.0
+1922.0,Los Chankas,Peru,986.0
+1926.0,Al-Afreeki,Libya,985.0
+1927.0,Luawa,Sierra Leone,984.0
+1928.0,Sovotours,Chad,984.0
+1932.0,Kowloon City,Hong Kong,983.0
+1931.0,Wologizi,Liberia,983.0
+1930.0,FC Suduroy,Faroe Islands,983.0
+1935.0,Aldier,Kyrgyzstan,983.0
+1934.0,Rahmatgonj MFS,Bangladesh,983.0
+1933.0,Turan,Kazakhstan,983.0
+1936.0,Shabab Al-Ghar,Libya,982.0
+1942.0,Mashal Muborak,Uzbekistan,981.0
+1941.0,Delfines Del Este,Dominican Republic,981.0
+1944.0,Gardnersville,Liberia,981.0
+1937.0,Derby Academie,Mali,981.0
+1938.0,Sardor Tursunzoda,Tajikistan,981.0
+1939.0,APS Bomet,Kenya,981.0
+1940.0,Mashujaa,Tanzania,981.0
+1943.0,Umm-Salal,Qatar,981.0
+1947.0,Central Stallions,Mongolia,980.0
+1945.0,Royal Vision,Burundi,980.0
+1952.0,Haras El Hodood,Egypt,980.0
+1951.0,Ekhaya,Malawi,980.0
+1950.0,PFK Montana,Bulgaria,980.0
+1946.0,Fountain Gate,Tanzania,980.0
+1948.0,FC Vaduz B,Liechtenstein,980.0
+1949.0,Penang,Malaysia,980.0
+1953.0,Black Lions,Botswana,980.0
+1955.0,Queens Park Rangers,Grenada,979.0
+1956.0,Urana,Niger,979.0
+1957.0,BS Dynamik,Burundi,979.0
+1958.0,FC Ruggell B,Liechtenstein,979.0
+1954.0,PDRM FC,Malaysia,979.0
+1959.0,Borough,Liberia,978.0
+1960.0,Bombada,Gambia,977.0
+1963.0,ChicÃ³,Colombia,977.0
+1966.0,AC Taipei,Chinese Taipei,977.0
+1964.0,Mbarara City,Uganda,977.0
+1962.0,Saham,Oman,977.0
+1965.0,Desportivo Matola,Mozambique,977.0
+1961.0,Envigado,Colombia,977.0
+1969.0,Chitipa United,Malawi,976.0
+1970.0,Bullom Stars,Sierra Leone,976.0
+1971.0,Al-Khmes,Libya,976.0
+1968.0,Lubumbashi Sport,Congo Dr,976.0
+1974.0,Club Peleen,Martinique,975.0
+1972.0,Etincelles,Rwanda,975.0
+1975.0,Al Malaab El Libby,Libya,975.0
+1973.0,Abacha City,Sierra Leone,975.0
+1979.0,Bishkek City,Kyrgyzstan,974.0
+1977.0,CFFEB,Burkina Faso,974.0
+1980.0,Gorilla,Rwanda,974.0
+1978.0,Juventud,Uruguay,974.0
+1976.0,San Juan Jabloteh,Trinidad And Tobago,974.0
+1981.0,Paget,Bermuda,973.0
+1983.0,Tarxien,Malta,973.0
+1982.0,Al Qadisiyah,Libya,973.0
+1986.0,Calendar Stars,Botswana,972.0
+1984.0,Al-Majd,Libya,972.0
+1988.0,Master 7,Laos,972.0
+1985.0,Thitsar Arman,Myanmar,972.0
+1990.0,Karfamoriah,Guinea,972.0
+1987.0,Chingale de Tete,Mozambique,972.0
+1989.0,ASFAG,Guinea,972.0
+1995.0,Khorfakkan,United Arab Emirates,971.0
+1996.0,Padang,Indonesia,971.0
+1998.0,Al Borouq,Libya,971.0
+1991.0,Aral,Uzbekistan,971.0
+1999.0,Juvenes/Dogana,San Marino,971.0
+1997.0,FC Vaduz C,Liechtenstein,971.0
+2001.0,Matagalpa,Nicaragua,971.0
+2000.0,Harbour View,Jamaica,971.0
+1993.0,Raadsan,Somalia,971.0
+1992.0,Guelson,Angola,971.0
+1994.0,Emat,Chad,971.0
+2006.0,Jubba,Somalia,970.0
+2009.0,Garage Express,Burundi,970.0
+2002.0,Al Shomooa,Libya,970.0
+2008.0,Kwekwe United,Zimbabwe,970.0
+2007.0,FC Mamer,Luxembourg,970.0
+2004.0,Qizilqum,Uzbekistan,970.0
+2005.0,Santa Green,Botswana,970.0
+2013.0,Al Watan,Libya,969.0
+2014.0,Riviere Du Rempart,Mauritius,969.0
+2012.0,Abi Al Ashar,Libya,969.0
+2010.0,Gantaalaha Afgooye,Somalia,969.0
+2011.0,GB FC,Laos,969.0
+2018.0,FC Libreville,Gabon,968.0
+2017.0,Diala,Iraq,968.0
+2015.0,Ghazl El Mahallah,Egypt,968.0
+2016.0,Pigotts Bullets,Antigua And Barbuda,968.0
+2019.0,Rutsiro,Rwanda,968.0
+2020.0,Platense Municipal,El Salvador,968.0
+2024.0,Mbeya City,Tanzania,967.0
+2026.0,Vitoria do Riboque,Sao Tome E Principe,967.0
+2025.0,Tabora United,Tanzania,967.0
+2025.0,TRA United,Tanzania,967.0
+2021.0,Jamshedpur,India,967.0
+2022.0,Odisha FC,India,967.0
+2023.0,Kairouanaise,Tunisia,967.0
+2027.0,Jedinstvo,Montenegro,966.0
+2028.0,Wefaq Ajdabiya,Libya,966.0
+2031.0,Juticalpa,Honduras,965.0
+2032.0,JK Tammeka,Estonia,965.0
+2030.0,Mtibwa Sugar,Tanzania,965.0
+2029.0,As Dgssie,Chad,965.0
+2035.0,Comerciantes Unidos,Peru,964.0
+2039.0,Domagnano,San Marino,964.0
+2038.0,Inter Nouakchott,Mauritania,964.0
+2034.0,Harju JK Laagri,Estonia,964.0
+2037.0,Inter Kashi,India,964.0
+2036.0,Bel Air,Seychelles,964.0
+2040.0,St. Davids,Grenada,964.0
+2033.0,Lugazi,Uganda,964.0
+2041.0,AS ZAM,Niger,963.0
+2042.0,Tanganyika,Congo Dr,963.0
+2045.0,Mons Calpe SC,Gibraltar,962.0
+2046.0,Downtown,Liberia,962.0
+2044.0,Piton,Reunion,962.0
+2043.0,Rodange,Luxembourg,962.0
+2047.0,JDFS Alberts,Latvia,961.0
+2048.0,Khosilot Parkhar,Tajikistan,961.0
+2049.0,PAS Mates,Mauritius,961.0
+2050.0,Al Sailiya,Qatar,960.0
+2051.0,Textafrica,Mozambique,960.0
+2052.0,MK Etancheite,Congo Dr,960.0
+2053.0,Prishtina e Re,Kosovo,959.0
+2055.0,Kinondoni MC,Tanzania,959.0
+2054.0,Marines,Rwanda,959.0
+2058.0,Mali Coura,Mali,959.0
+2056.0,Al Dahra,Libya,959.0
+2057.0,Real Maldives,Seychelles,959.0
+2059.0,Club Colonial,Martinique,958.0
+2062.0,Hong Kong Rangers,Hong Kong,958.0
+2061.0,Hard Rock,Grenada,958.0
+2060.0,Operarios,Sao Tome E Principe,958.0
+2069.0,Al-Shahaniya,Qatar,958.0
+2064.0,ASC HLM,Senegal,958.0
+2063.0,Bazar Brothers,Seychelles,958.0
+2066.0,Manika,Congo Dr,958.0
+2065.0,San Giovanni,San Marino,958.0
+2068.0,Yves,Chad,958.0
+2067.0,Ittihad Gharyan,Libya,958.0
+2075.0,RCC Kamsar,Guinea,957.0
+2074.0,Molodechno,Belarus,957.0
+2073.0,FC Schaan B,Liechtenstein,957.0
+2072.0,Camerhogne,Grenada,957.0
+2070.0,Talant,Kyrgyzstan,957.0
+2071.0,Al Murooj,Libya,957.0
+2077.0,UPDF,Uganda,956.0
+2080.0,BFC Daugavpils,Latvia,956.0
+2076.0,Al Hikma,Lebanon,956.0
+2078.0,Ksar,Mauritania,956.0
+2079.0,Anges Verts,Congo Dr,956.0
+2085.0,Al Naser,Kuwait,955.0
+2083.0,Kelantan The Real Warriors,Malaysia,955.0
+2084.0,Etoile de Kivu,Congo Dr,955.0
+2089.0,Sport Sebaco,Nicaragua,955.0
+2087.0,Al Hazem,Saudi Arabia,955.0
+2082.0,Jeenyo,Somalia,955.0
+2086.0,Birkenhead,New Zealand,955.0
+2088.0,Al Tahaddi,Libya,955.0
+2081.0,Kayanza United,Burundi,955.0
+2093.0,Sagadam,Turkmenistan,954.0
+2092.0,Primeiro de Maio,Angola,954.0
+2090.0,Darnes,Libya,954.0
+2091.0,Central FC,Trinidad And Tobago,954.0
+2095.0,Western Springs,New Zealand,953.0
+2094.0,Trenelle,Martinique,953.0
+2098.0,Al Najma,Saudi Arabia,952.0
+2096.0,Tadamon,Lebanon,952.0
+2105.0,C.D. Jalapa,Nicaragua,951.0
+2100.0,Al-Tirsana,Libya,951.0
+2102.0,Chebel Citizens,Mauritius,951.0
+2104.0,Ubombo Sugar,Swaziland,951.0
+2106.0,Sport Boys,Peru,951.0
+2099.0,Freeport,Liberia,951.0
+2101.0,Liberte,Niger,951.0
+2103.0,Ibri,Oman,951.0
+2108.0,Andijan,Uzbekistan,950.0
+2109.0,Murata,San Marino,950.0
+2107.0,FC Renaissance,Congo Dr,950.0
+2112.0,Members,Lesotho,949.0
+2110.0,Auckland FC 2,New Zealand,949.0
+2111.0,Din. Samarkand,Uzbekistan,949.0
+2114.0,Asiagoal Bishkek,Kyrgyzstan,948.0
+2115.0,Taichung Rock,Chinese Taipei,948.0
+2116.0,AS UAM,Niger,948.0
+2113.0,Tourbillon,Chad,948.0
+2121.0,Ngozi City FC,Burundi,947.0
+2119.0,Beau Bassin,Mauritius,947.0
+2118.0,Chapelton,Jamaica,947.0
+2117.0,Khan Shaykhun,Syria,947.0
+2120.0,York Utd,Canada,947.0
+2120.0,Inter Toronto,Canada,947.0
+2125.0,Madani,Sudan,946.0
+2122.0,Olympic Niamey,Niger,946.0
+2123.0,Manzini Sea Birds,Swaziland,946.0
+2124.0,New Jack,Congo Dr,946.0
+2129.0,Carroi,Andorra,945.0
+2127.0,Celeste,Congo Dr,945.0
+2134.0,Tshikas,Congo Dr,945.0
+2131.0,Kerala Blasters,India,945.0
+2132.0,Buhimba,Uganda,945.0
+2126.0,Tiffy Army,Cambodia,945.0
+2130.0,Tatung,Chinese Taipei,945.0
+2133.0,FC Kuressaare,Estonia,945.0
+2137.0,Miramar,Uruguay,944.0
+2136.0,LU FC,Lesotho,944.0
+2138.0,Maroala,Lesotho,944.0
+2139.0,Potters,Antigua And Barbuda,944.0
+2141.0,Dagon Port,Myanmar,944.0
+2142.0,Saint-Luc,Congo Dr,944.0
+2135.0,Freetown City,Sierra Leone,944.0
+2140.0,Muzinga,Burundi,944.0
+2143.0,SC Delhi,India,944.0
+2149.0,Cajamarca,Peru,943.0
+2144.0,Jarabacoa,Dominican Republic,1249.5
+2147.0,Al-Suqoor,Libya,943.0
+2145.0,Juan Pablo II,Peru,943.0
+2146.0,Veraguas,Panama,943.0
+2148.0,Mathare Utd.,Kenya,943.0
+2150.0,Herrera,Panama,942.0
+2153.0,Badbaado,Somalia,941.0
+2152.0,Extension Gunners,Botswana,941.0
+2154.0,Navua,Fiji,941.0
+2160.0,X-Roads Warriors,Bermuda,940.0
+2157.0,Machokha,Lesotho,940.0
+2162.0,Christchurch,New Zealand,940.0
+2156.0,Lynx FC,Gibraltar,940.0
+2159.0,Devonshire Colts,Bermuda,940.0
+2161.0,Songwe Border,Malawi,940.0
+2155.0,Galactik,Chad,940.0
+2158.0,Green Farmers,Burundi,940.0
+2163.0,FC Triesen B,Liechtenstein,939.0
+2165.0,Drenica,Kosovo,939.0
+2164.0,Garden Stars,Antigua And Barbuda,939.0
+2167.0,Treasure Beach,Jamaica,938.0
+2168.0,Liphakoe,Lesotho,938.0
+2171.0,Tahoua,Niger,938.0
+2169.0,Yarmanya United,Myanmar,938.0
+2173.0,Riviere des Galets,Reunion,937.0
+2174.0,Al-Budaiya,Bahrain,937.0
+2172.0,Ethio Electric,Ethiopia,937.0
+2180.0,Tabankulu,Swaziland,936.0
+2175.0,Molynes,Jamaica,936.0
+2176.0,Salavan United,Laos,936.0
+2178.0,Brothers U.,Bangladesh,936.0
+2181.0,Calvary,Uganda,936.0
+2179.0,Auckland United,New Zealand,936.0
+2177.0,Tanjong Pagar,Singapore,936.0
+2183.0,Samger,Gambia,935.0
+2182.0,Sur Club,Oman,935.0
+2184.0,Ezulwini,Swaziland,935.0
+2185.0,Dibba Al Fujairah,United Arab Emirates,934.0
+2186.0,Alianza Huanuco,Peru,934.0
+2188.0,Racing,Lebanon,934.0
+2187.0,Lao Army FC,Laos,934.0
+2191.0,Al-Shouleh,Syria,933.0
+2192.0,Barkchi Hisor,Tajikistan,933.0
+2189.0,Bahrain SC,Bahrain,933.0
+2190.0,FK Istaravshan,Tajikistan,933.0
+2193.0,AJEB,Burkina Faso,933.0
+2197.0,Hulbuk,Tajikistan,932.0
+2196.0,Khovd Western,Mongolia,932.0
+2195.0,FC Triesenberg B,Liechtenstein,932.0
+2198.0,Wellington Phoenix 2,New Zealand,931.0
+2200.0,Juventus,Haiti,930.0
+2201.0,1976 Phoenix FC,Trinidad And Tobago,930.0
+2199.0,Fehra,Chad,930.0
+2202.0,Coastal Spirit,New Zealand,929.0
+2204.0,Morne des Esses,Martinique,929.0
+2203.0,FK Tukums 2000,Latvia,929.0
+2205.0,Al-Andalus,Libya,928.0
+2208.0,Malole,Congo Dr,928.0
+2206.0,Green City,Antigua And Barbuda,928.0
+2207.0,Manonyane,Lesotho,928.0
+2209.0,Ayacucho,Peru,927.0
+2211.0,Dangkor,Cambodia,927.0
+2212.0,Chennaiyin,India,927.0
+2210.0,Al Majd,Syria,927.0
+2210.0,Damascus Al-Ahli,Syria,927.0
+2215.0,Al Dhafra,United Arab Emirates,925.0
+2217.0,Inter de Sainte-Anne,Martinique,924.0
+2216.0,Prison Service,Trinidad And Tobago,924.0
+2218.0,Esperanca,Andorra,923.0
+2219.0,Golden Star,Martinique,923.0
+2220.0,Western Suburbs,New Zealand,922.0
+2221.0,Amawele,Swaziland,918.0
+2224.0,Hunters,Mongolia,917.0
+2223.0,East Bengal,India,917.0
+2222.0,Amagaju,Rwanda,917.0
+2225.0,Attacking Saints,Antigua And Barbuda,916.0
+2229.0,Leo Victor,Surinam,915.0
+2227.0,Faetano,San Marino,915.0
+2226.0,Umayya,Syria,915.0
+2228.0,Robert,Martinique,915.0
+2230.0,Luang Prabang United,Laos,914.0
+2232.0,AS New Soger,Congo Dr,913.0
+2233.0,Pacific FC,Canada,912.0
+2234.0,Shortan Guzor,Uzbekistan,912.0
+2236.0,Ugyen Academy,Bhutan,911.0
+2235.0,Al Jahra,Kuwait,911.0
+2240.0,Manzini Wanderers,Swaziland,910.0
+2238.0,Persijap Jepara,Indonesia,910.0
+2239.0,Bubali,Aruba,910.0
+2237.0,Boulevard Blazers,Bermuda,910.0
+2241.0,US Panda,Congo Dr,909.0
+2242.0,Al-Anwar,Libya,908.0
+2243.0,HFX Wanderers,Canada,908.0
+2244.0,Yaracuyanos,Venezuela,908.0
+2245.0,Loubha,Guinea,907.0
+2247.0,North Stars,Grenada,907.0
+2246.0,USM,Chad,907.0
+2249.0,John Hughes,Antigua And Barbuda,906.0
+2248.0,Al Ahli,Jordan,906.0
+2250.0,Sama Al Sarhan,Jordan,906.0
+2251.0,Parnu JK Vaprus,Estonia,906.0
+2252.0,Rakhine United,Myanmar,905.0
+2254.0,Jubilee,Liberia,902.0
+2253.0,Stars J. Talents,Chad,902.0
+2255.0,JK Kalev Tallinn,Estonia,902.0
+2256.0,Nadroga,Fiji,900.0
+2258.0,Marsouins,Reunion,900.0
+2257.0,BFF Academy U19,Bhutan,900.0
+2260.0,Shamrock,Grenada,898.0
+2262.0,UNAN-Managua,Nicaragua,898.0
+2261.0,YMSC,Bermuda,898.0
+2263.0,Buxoro,Uzbekistan,898.0
+2264.0,TB Tvoroyri,Faroe Islands,897.0
+2265.0,San Marino Academy U22,San Marino,896.0
+2266.0,Rangers FC,Swaziland,896.0
+2267.0,Jennings,Antigua And Barbuda,895.0
+2268.0,Sisonkhe,Swaziland,894.0
+2270.0,Ulaangom City,Mongolia,893.0
+2271.0,Nasinu,Fiji,893.0
+2269.0,Tshinkunku,Congo Dr,893.0
+2272.0,Tuloy,Philippines,893.0
+2274.0,SAB Spartans,Grenada,892.0
+2276.0,Arambagh,Bangladesh,891.0
+2275.0,FK Jelgava,Latvia,891.0
+2277.0,Al Buqaa,Jordan,889.0
+2279.0,Malanti Chiefs,Swaziland,888.0
+2280.0,Khovd,Mongolia,888.0
+2278.0,Estrella,Aruba,888.0
+2281.0,Namtha United,Laos,887.0
+2284.0,Maharlika,Philippines,886.0
+2283.0,Aiglon Lamentin,Martinique,886.0
+2285.0,Southern City,Bhutan,886.0
+2282.0,Xorazm Urganch,Uzbekistan,886.0
+2286.0,Don Bosco Garelli,Philippines,885.0
+2287.0,SC GrobiÅa,Latvia,884.0
+2288.0,Khoromkhon,Mongolia,884.0
+2289.0,Metta,Latvia,883.0
+2293.0,Vancouver FC,Canada,882.0
+2292.0,Tagour Provincial Club,Niger,882.0
+2290.0,Rancho Santana,Nicaragua,882.0
+2291.0,Tsirang,Bhutan,882.0
+2294.0,Ilbirs,Kyrgyzstan,881.0
+2295.0,Samtse,Bhutan,879.0
+2296.0,Pennarossa,San Marino,877.0
+2297.0,Nebitci,Turkmenistan,876.0
+2299.0,Tavua,Fiji,875.0
+2298.0,Tensung,Bhutan,875.0
+2301.0,Morvant Caledonia Utd,Trinidad And Tobago,873.0
+2302.0,Real Koyari,Aruba,873.0
+2303.0,Savannakhet,Laos,872.0
+2304.0,Panjsher,Tajikistan,872.0
+2305.0,La Horquetta,Trinidad And Tobago,871.0
+2307.0,FC Asgabat,Turkmenistan,869.0
+2306.0,North East Utd,India,869.0
+2309.0,Al Tadamon,Kuwait,866.0
+2308.0,Horriya,Syria,866.0
+2310.0,Valour,Canada,866.0
+2311.0,Gicumbi,Rwanda,865.0
+2312.0,Point Fortin,Trinidad And Tobago,862.0
+2313.0,Moi Kompong Dewa,Cambodia,862.0
+2314.0,Jazeera,Somalia,860.0
+2315.0,Ottos Rangers,Antigua And Barbuda,859.0
+2316.0,Muhanga,Rwanda,857.0
+2318.0,Life FC,Cambodia,855.0
+2317.0,Young Lions,Singapore,855.0
+2319.0,Manchester 62,Gibraltar,853.0
+2320.0,Emulation,Martinique,853.0
+2321.0,Kopetdag Asgabat,Turkmenistan,851.0
+2323.0,Lions Gibraltar,Gibraltar,850.0
+2322.0,Champasak Avenir,Laos,850.0
+2324.0,Revengers,Seychelles,848.0
+2325.0,Eagles FC,Trinidad And Tobago,843.0
+2326.0,Hound Dogs,Gibraltar,841.0
+2327.0,Real Madriz,Nicaragua,840.0
+2328.0,Hong Kong FC,Hong Kong,827.0
+2329.0,Merw,Turkmenistan,820.0
+2330.0,Philippine Army,Philippines,808.0
+2331.0,Inter Wanica,Surinam,807.0
+2332.0,Mendiola FC 1991,Philippines,806.0
+2333.0,Broki,Surinam,805.0
+2334.0,Kirivong Sok Sen Chey,Cambodia,798.0
+2335.0,Cailungo,San Marino,793.0
+2336.0,Ming Chuan University F.C.,Chinese Taipei,788.0
+2337.0,Super Nova,Latvia,785.0
+2338.0,San Cristobal,Dominican Republic,772.0
+2339.0,Glacis United,Gibraltar,746.0
+2340.0,Kyrgyzaltyn,Kyrgyzstan,745.0
+2341.0,Europa Point,Gibraltar,735.0
+2342.0,College 1975 FC,Gibraltar,700.0
+,,,1497.7
